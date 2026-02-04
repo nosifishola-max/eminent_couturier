@@ -1,0 +1,58 @@
+import Link from "next/link";
+import { Mail, Phone, MessageCircle, MapPin, SewingPinIcon } from "lucide-react";
+
+export function Footer() {
+  return (
+    <footer className="bg-muted/40">
+      <div className="container py-12">
+        <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
+          <div className="md:col-span-1">
+            <Link href="/" className="flex items-center space-x-2 mb-4">
+                <SewingPinIcon className="h-6 w-6 text-primary" />
+                <span className="text-xl font-bold font-headline">Threads of Kin</span>
+            </Link>
+            <p className="text-sm text-muted-foreground">Elegance, Redefined. Crafting timeless Nigerian fashion with premium fabrics and exquisite tailoring.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
+            <ul className="space-y-2">
+              <li><Link href="/shop" className="text-sm hover:text-primary transition-colors">Shop</Link></li>
+              <li><Link href="/custom-order" className="text-sm hover:text-primary transition-colors">Custom Order</Link></li>
+              <li><Link href="/about" className="text-sm hover:text-primary transition-colors">About Us</Link></li>
+              <li><Link href="/contact" className="text-sm hover:text-primary transition-colors">Contact</Link></li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-lg font-semibold mb-4">Contact Us</h3>
+            <ul className="space-y-3 text-sm">
+              <li className="flex items-center gap-2">
+                <Mail className="h-4 w-4 text-primary" />
+                <a href="mailto:contact@threadsofkin.com" className="hover:text-primary transition-colors">contact@threadsofkin.com</a>
+              </li>
+              <li className="flex items-center gap-2">
+                <Phone className="h-4 w-4 text-primary" />
+                <a href="tel:+2348012345678" className="hover:text-primary transition-colors">+234 801 234 5678</a>
+              </li>
+              <li className="flex items-center gap-2">
+                <MessageCircle className="h-4 w-4 text-primary" />
+                <a href="https://wa.me/2348012345678" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">WhatsApp</a>
+              </li>
+              <li className="flex items-start gap-2">
+                <MapPin className="h-4 w-4 text-primary mt-1" />
+                <span>123 Fashion Avenue, Lagos, Nigeria</span>
+              </li>
+            </ul>
+          </div>
+          <div>
+             <h3 className="text-lg font-semibold mb-4">Follow Us</h3>
+            <p className="text-sm text-muted-foreground">Stay connected on social media for our latest collections and updates.</p>
+            {/* Add social media icons here later */}
+          </div>
+        </div>
+        <div className="mt-8 border-t pt-6 text-center text-sm text-muted-foreground">
+          <p>&copy; {new Date().getFullYear()} Threads of Kin. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

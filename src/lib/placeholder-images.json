@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "Elegant fashion shot for hero section",
+      "imageUrl": "https://images.unsplash.com/photo-1627292441194-0280c19e74e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYXNoaW9uJTIwbW9kZWx8ZW58MHx8fHwxNzcwMTU3MzQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion model"
+    },
+    {
+      "id": "product-kaftan",
+      "description": "A stylish kaftan",
+      "imageUrl": "https://images.unsplash.com/photo-1758551465157-7d4ae9985169?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxrYWZ0YW4lMjBjbG90aGluZ3xlbnwwfHx8fDE3NzAyMzA4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kaftan clothing"
+    },
+    {
+      "id": "product-dress",
+      "description": "A beautiful ready-made dress",
+      "imageUrl": "https://images.unsplash.com/photo-1547697933-66bcb20f114a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbGVnYW50JTIwZHJlc3N8ZW58MHx8fHwxNzcwMjA5NTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "elegant dress"
+    },
+    {
+      "id": "product-agbada",
+      "description": "A traditional Agbada outfit",
+      "imageUrl": "https://images.unsplash.com/photo-1763823183722-bba1c4f14c4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhZ2JhZGElMjBtYW58ZW58MHx8fHwxNzcwMjMwODQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "agbada man"
+    },
+    {
+      "id": "product-suit",
+      "description": "A modern well-tailored suit",
+      "imageUrl": "https://images.unsplash.com/photo-1613181013804-1dcba09e6a9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBzdWl0fGVufDB8fHx8MTc3MDEyMjUwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man suit"
+    },
+    {
+      "id": "product-vintage",
+      "description": "A vintage style outfit",
+      "imageUrl": "https://images.unsplash.com/photo-1652267389101-553eced76024?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx2aW50YWdlJTIwZmFzaGlvbnxlbnwwfHx8fDE3NzAxNTQ3NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage fashion"
+    },
+    {
+      "id": "product-corporate",
+      "description": "Corporate wear for women",
+      "imageUrl": "https://images.unsplash.com/photo-1611432579402-7037e3e2c1e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXNpbmVzcyUyMHdvbWFufGVufDB8fHx8MTc3MDIxNjIzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business woman"
+    },
+    {
+      "id": "fabric-silk",
+      "description": "Smooth silk fabric",
+      "imageUrl": "https://images.unsplash.com/photo-1594734415578-00fc9540929b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaWxrJTIwdGV4dHVyZXxlbnwwfHx8fDE3NzAyMjEwMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk texture"
+    },
+    {
+      "id": "fabric-cotton",
+      "description": "High-quality cotton fabric",
+      "imageUrl": "https://images.unsplash.com/photo-1599753931952-654e960af582?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb3R0b24lMjBmYWJyaWN8ZW58MHx8fHwxNzcwMjMwODQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cotton fabric"
+    },
+    {
+      "id": "fabric-lace",
+      "description": "Intricate lace material",
+      "imageUrl": "https://images.unsplash.com/photo-1558568368-dc03d41f78df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYWNlJTIwcGF0dGVybnxlbnwwfHx8fDE3NzAyMzA4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lace pattern"
+    },
+    {
+      "id": "avatar-1",
+      "description": "Customer avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1557053910-d9eadeed1c58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc3MDIwMjU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-2",
+      "description": "Customer avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1636377985931-898218afd306?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzAyMDA4MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "about-us-image",
+      "description": "Image for the about us page",
+      "imageUrl": "https://images.unsplash.com/photo-1753162661728-9c12d689022b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0YWlsb3IlMjB3b3Jrc2hvcHxlbnwwfHx8fDE3NzAyMzA4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tailor workshop"
+    }
+  ]
 }
