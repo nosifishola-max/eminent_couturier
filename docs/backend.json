@@ -1,0 +1,370 @@
+{
+  "entities": {
+    "Product": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Product",
+      "type": "object",
+      "description": "Represents a ready-made clothing item available for purchase.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the product."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the product."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the product."
+        },
+        "images": {
+          "type": "array",
+          "description": "Array of image URLs for the product.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "price": {
+          "type": "number",
+          "description": "Price of the product."
+        },
+        "sizes": {
+          "type": "array",
+          "description": "Available sizes for the product.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fabricDescription": {
+          "type": "string",
+          "description": "Description of the fabric used in the product."
+        },
+        "category": {
+          "type": "string",
+          "description": "Category of the product (e.g., Men, Women, Traditional Wear)."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "description",
+        "images",
+        "price",
+        "sizes",
+        "fabricDescription",
+        "category"
+      ]
+    },
+    "CustomOrder": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CustomOrder",
+      "type": "object",
+      "description": "Represents a custom tailoring request submitted by a customer.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the custom order."
+        },
+        "customerId": {
+          "type": "string",
+          "description": "Reference to Customer. (Relationship: Customer 1:N CustomOrder)"
+        },
+        "measurements": {
+          "type": "string",
+          "description": "JSON string containing customer measurements."
+        },
+        "fabricPreference": {
+          "type": "string",
+          "description": "Customer's preference for fabric."
+        },
+        "styleDescription": {
+          "type": "string",
+          "description": "Detailed description of the desired style."
+        },
+        "imageReferences": {
+          "type": "array",
+          "description": "Array of references to images uploaded by the customer for style inspiration.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "orderDate": {
+          "type": "string",
+          "description": "Date the order was placed.",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string",
+          "description": "The status of the order",
+          "format": "string"
+        }
+      },
+      "required": [
+        "id",
+        "customerId",
+        "measurements",
+        "fabricPreference",
+        "styleDescription",
+        "orderDate",
+        "status"
+      ]
+    },
+    "CustomerReview": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "CustomerReview",
+      "type": "object",
+      "description": "Represents a customer review or testimonial.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the customer review."
+        },
+        "customerId": {
+          "type": "string",
+          "description": "Reference to Customer. (Relationship: Customer 1:N CustomerReview)"
+        },
+        "rating": {
+          "type": "number",
+          "description": "Rating given by the customer (e.g., 1-5)."
+        },
+        "comment": {
+          "type": "string",
+          "description": "Text of the customer's review."
+        },
+        "reviewDate": {
+          "type": "string",
+          "description": "Date the review was submitted.",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "customerId",
+        "rating",
+        "comment",
+        "reviewDate"
+      ]
+    },
+    "Fabric": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Fabric",
+      "type": "object",
+      "description": "Represents a type of fabric used in clothing items.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the fabric."
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the fabric (e.g., Cotton, Silk, Linen)."
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the fabric's properties and textures."
+        },
+        "imageUrl": {
+          "type": "string",
+          "description": "URL of an image showcasing the fabric."
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "description",
+        "imageUrl"
+      ]
+    },
+    "Customer": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "Customer",
+      "type": "object",
+      "description": "Represents a customer of the tailoring business.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the customer."
+        },
+        "firstName": {
+          "type": "string",
+          "description": "First name of the customer."
+        },
+        "lastName": {
+          "type": "string",
+          "description": "Last name of the customer."
+        },
+        "email": {
+          "type": "string",
+          "description": "Email address of the customer.",
+          "format": "email"
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "Phone number of the customer."
+        },
+        "address": {
+          "type": "string",
+          "description": "Address of the customer."
+        }
+      },
+      "required": [
+        "id",
+        "firstName",
+        "lastName",
+        "email",
+        "phoneNumber"
+      ]
+    },
+    "MeasurementHistory": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "title": "MeasurementHistory",
+      "type": "object",
+      "description": "Stores the measurement history for a returning customer.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique identifier for the measurement history entry."
+        },
+        "customerId": {
+          "type": "string",
+          "description": "Reference to Customer. (Relationship: Customer 1:N MeasurementHistory)"
+        },
+        "measurementDate": {
+          "type": "string",
+          "description": "Date when the measurements were taken.",
+          "format": "date-time"
+        },
+        "measurements": {
+          "type": "string",
+          "description": "JSON string containing the customer's measurements."
+        }
+      },
+      "required": [
+        "id",
+        "customerId",
+        "measurementDate",
+        "measurements"
+      ]
+    }
+  },
+  "auth": {
+    "providers": [
+      "password",
+      "anonymous"
+    ]
+  },
+  "firestore": {
+    "structure": [
+      {
+        "path": "/products/{productId}",
+        "definition": {
+          "entityName": "Product",
+          "schema": {
+            "$ref": "#/backend/entities/Product"
+          },
+          "description": "Stores information about ready-made clothing items available for purchase.",
+          "params": [
+            {
+              "name": "productId",
+              "description": "Unique identifier for the product."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}",
+        "definition": {
+          "entityName": "Customer",
+          "schema": {
+            "$ref": "#/backend/entities/Customer"
+          },
+          "description": "Stores customer profile data.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "Unique identifier for the customer (equal to the Firebase Auth UID)."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/customOrders/{orderId}",
+        "definition": {
+          "entityName": "CustomOrder",
+          "schema": {
+            "$ref": "#/backend/entities/CustomOrder"
+          },
+          "description": "Stores custom tailoring requests submitted by a customer. Includes denormalized 'customerId' for authorization independence.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "Unique identifier for the customer (equal to the Firebase Auth UID)."
+            },
+            {
+              "name": "orderId",
+              "description": "Unique identifier for the custom order."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/customerReviews/{reviewId}",
+        "definition": {
+          "entityName": "CustomerReview",
+          "schema": {
+            "$ref": "#/backend/entities/CustomerReview"
+          },
+          "description": "Stores customer reviews and testimonials. Includes denormalized 'customerId' for authorization independence.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "Unique identifier for the customer (equal to the Firebase Auth UID)."
+            },
+            {
+              "name": "reviewId",
+              "description": "Unique identifier for the customer review."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/fabrics/{fabricId}",
+        "definition": {
+          "entityName": "Fabric",
+          "schema": {
+            "$ref": "#/backend/entities/Fabric"
+          },
+          "description": "Stores information about different types of fabrics used in clothing items.",
+          "params": [
+            {
+              "name": "fabricId",
+              "description": "Unique identifier for the fabric."
+            }
+          ]
+        }
+      },
+      {
+        "path": "/users/{userId}/measurementHistory/{measurementId}",
+        "definition": {
+          "entityName": "MeasurementHistory",
+          "schema": {
+            "$ref": "#/backend/entities/MeasurementHistory"
+          },
+          "description": "Stores measurement history for returning customers. Includes denormalized 'customerId' for authorization independence.",
+          "params": [
+            {
+              "name": "userId",
+              "description": "Unique identifier for the customer (equal to the Firebase Auth UID)."
+            },
+            {
+              "name": "measurementId",
+              "description": "Unique identifier for the measurement history entry."
+            }
+          ]
+        }
+      }
+    ],
+    "reasoning": "The Firestore data structure is designed to support the Threads of Kin application, focusing on custom tailoring and ready-made clothing. It prioritizes authorization independence, clarity, and scalability.\n\nAuthorization Independence is achieved by avoiding hierarchical `get()` calls in security rules.  Ownership and access control are enforced through path-based ownership for user-specific data and membership maps where applicable. This enables atomic operations and simplifies security rule management. For example, `customOrders` are stored under the `users/{userId}` path, giving each user ownership over their data.\n\nStructural Segregation is used to separate data with different security requirements.  User-specific data (custom orders, measurement history, and customer reviews) is stored in subcollections under `/users/{userId}`, ensuring only the user has access unless explicitly shared. Publicly accessible data, such as available fabrics and product catalogs, are stored in top-level collections like `/fabrics` and `/products`.\n\nAccess Modeling employs consistent patterns for authorization. Path-based ownership is used for user-owned data (`/users/{userId}/customOrders/{orderId}`). Collaborative data patterns are not explicitly needed based on the requirements. The structure is designed to be easily extensible to incorporate collaborative features by using membership maps if required in the future.\n\nQAPs (Rules are not Filters) are supported by structural segregation. Listing products or fabrics does not require filtering based on user roles or permissions, as these are stored in top-level collections with uniform access requirements.\n\nSpecifically:\n- `/users/{userId}`: This path stores all user specific data, e.g. custom orders, measurement history, and customer reviews. Using the UID in the path grants the user ownership over their data and is highly secure.\n- `/products`: Stores publicly available product information.\n\nThis structure is optimized for the given requirements, enabling secure and efficient data management."
+  }
+}

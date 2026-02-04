@@ -1,0 +1,144 @@
+/**
+ * This Firestore Security Ruleset is designed for the "Threads of Kin" tailoring application.
+ *
+ * Core Philosophy:
+ * The security model is built on a strict user-ownership principle. All sensitive or personal user data
+ * is stored within a dedicated user-specific document tree, making the user's authentication UID the
+ * primary gatekeeper for access. Publicly browsable data, like product and fabric catalogs, is
+ * intentionally separated into top-level collections.
+ *
+ * Data Structure:
+ * All user-specific data, including custom orders, measurement history, and reviews, is nested
+ * under the `/users/{userId}` path. This structural choice provides a secure and scalable foundation
+ * for managing user-owned content. Public catalogs like `/products` and `/fabrics` exist at the
+ * root level for easy, open access.
+ *
+ * Key Security Decisions:
+ * - User Isolation: A user can only access data within their own `/users/{userId}` path.
+ * - No User Listing: It is impossible for any client to list all documents in the `/users` collection,
+ *   protecting user privacy.
+ * - Public Reads, Restricted Writes: Top-level collections like `/products` and `/fabrics` are
+ *   publicly readable by anyone to support the e-commerce storefront. However, all write operations
+ *   are denied by default, enforcing a secure posture that requires explicit administrative
+ *   privileges (e.g., via a Cloud Function) to manage catalog content.
+ *
+ * Denormalization for Authorization:
+ * To ensure fast and simple authorization checks, subcollection documents (like CustomOrder) must
+ * contain a denormalized `customerId` field. The rules enforce on creation that this `customerId`
+ * matches the `userId` from the document path, ensuring a permanent and unbreakable link between
+ * the data and its owner. This avoids slow and costly `get()` calls to parent documents.
+ *
+ * Structural Segregation:
+ * The separation of private user subcollections (e.g., `/users/{userId}/customOrders`) from public
+ * top-level collections (e.g., `/products`) is a deliberate design choice. It creates a clear
+ * security boundary that simplifies rules for list operations and prevents accidental data exposure.
+ */
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions for reusable logic
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Checks if the requesting user is the owner of the document based on the path's userId.
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    // Checks if the requesting user is the owner of an existing document.
+    // CRITICAL: Used for safe updates and deletes to prevent acting on non-existent data.
+    function isExistingOwner(userId) {
+      return isOwner(userId) && resource != null;
+    }
+
+    /**
+     * @description Publicly readable catalog of products. Writes are disabled by default
+     *              as they should be handled by an admin role not defined for clients.
+     * @path /products/{productId}
+     * @allow An unauthenticated visitor (auth=null) can (get) or (list) all products.
+     * @deny An authenticated user (auth!=null) cannot (create) a new product.
+     * @principle "Public Read, Admin-Only Writes" - Secures catalog data from public modification.
+     */
+    match /products/{productId} {
+      allow get, list: if true;
+      allow create: if false; // TODO: Implement admin-only access, e.g., via custom claims
+      allow update: if false; // TODO: Implement admin-only access, e.g., via custom claims
+      allow delete: if false; // TODO: Implement admin-only access, e.g., via custom claims
+    }
+
+    /**
+     * @description Publicly readable catalog of fabrics. Writes are disabled by default
+     *              as they should be handled by an admin role not defined for clients.
+     * @path /fabrics/{fabricId}
+     * @allow An unauthenticated visitor (auth=null) can (get) or (list) all fabrics.
+     * @deny An authenticated user (auth!=null) cannot (update) an existing fabric.
+     * @principle "Public Read, Admin-Only Writes" - Secures catalog data from public modification.
+     */
+    match /fabrics/{fabricId} {
+      allow get, list: if true;
+      allow create: if false; // TODO: Implement admin-only access, e.g., via custom claims
+      allow update: if false; // TODO: Implement admin-only access, e.g., via custom claims
+      allow delete: if false; // TODO: Implement admin-only access, e.g., via custom claims
+    }
+
+    /**
+     * @description Customer profile data. A user can create their own profile, but cannot
+     *              see or list other users' profiles.
+     * @path /users/{userId}
+     * @allow A new user with uid 'user-abc' can (create) their profile at '/users/user-abc'.
+     * @deny Another user 'user-xyz' cannot (get) the profile at '/users/user-abc'.
+     * @principle "Restricts access to a user's own data tree" and prevents user enumeration.
+     */
+    match /users/{userId} {
+      allow get: if isOwner(userId);
+      allow list: if false;
+      allow create: if isOwner(userId) && request.resource.data.id == userId;
+      allow update: if isExistingOwner(userId) && request.resource.data.id == resource.data.id;
+      allow delete: if isExistingOwner(userId);
+
+      /**
+       * @description A user's private collection of custom tailoring orders.
+       * @path /users/{userId}/customOrders/{orderId}
+       * @allow User 'user-abc' can (create) a new order in '/users/user-abc/customOrders'.
+       * @deny User 'user-xyz' cannot (list) orders from '/users/user-abc/customOrders'.
+       * @principle "Enforces document ownership for all operations" and validates relational integrity.
+       */
+      match /customOrders/{orderId} {
+        allow get, list: if isOwner(userId);
+        allow create: if isOwner(userId) && request.resource.data.customerId == userId;
+        allow update: if isExistingOwner(userId) && request.resource.data.customerId == resource.data.customerId;
+        allow delete: if isExistingOwner(userId);
+      }
+
+      /**
+       * @description A user's private collection of their own reviews or testimonials.
+       * @path /users/{userId}/customerReviews/{reviewId}
+       * @allow User 'user-abc' can (get) their own review from '/users/user-abc/customerReviews/rev-123'.
+       * @deny User 'user-xyz' cannot (delete) a review from '/users/user-abc/customerReviews/rev-123'.
+       * @principle "Enforces document ownership for all operations" and validates relational integrity.
+       */
+      match /customerReviews/{reviewId} {
+        allow get, list: if isOwner(userId);
+        allow create: if isOwner(userId) && request.resource.data.customerId == userId;
+        allow update: if isExistingOwner(userId) && request.resource.data.customerId == resource.data.customerId;
+        allow delete: if isExistingOwner(userId);
+      }
+
+      /**
+       * @description A user's private measurement history for easy re-ordering.
+       * @path /users/{userId}/measurementHistory/{measurementId}
+       * @allow User 'user-abc' can (update) their measurement entry at '/users/user-abc/measurementHistory/m-123'.
+       * @deny User 'user-xyz' cannot (create) a measurement entry in '/users/user-abc/measurementHistory'.
+       * @principle "Enforces document ownership for all operations" and validates relational integrity.
+       */
+      match /measurementHistory/{measurementId} {
+        allow get, list: if isOwner(userId);
+        allow create: if isOwner(userId) && request.resource.data.customerId == userId;
+        allow update: if isExistingOwner(userId) && request.resource.data.customerId == resource.data.customerId;
+        allow delete: if isExistingOwner(userId);
+      }
+    }
+  }
+}
