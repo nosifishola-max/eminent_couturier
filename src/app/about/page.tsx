@@ -32,7 +32,7 @@ export default function AboutPage() {
           <div className="space-y-6 text-muted-foreground leading-relaxed">
             <h2 className="text-3xl font-bold font-headline text-foreground">From Heritage to High Fashion</h2>
             <p>
-              {BRAND_NAME} was born from a passion for Nigeria's rich textile history and a deep respect for the art of tailoring. Our founder, drawing inspiration from generations of family artisans, envisioned a brand that would celebrate Nigerian culture on a global stage. We started in a small workshop in Lagos, with a simple mission: to create beautiful, high-quality clothing that makes people feel confident and proud of their heritage.
+              {BRAND_NAME} was born from a passion for Nigeria's rich textile history and a deep respect for the art of tailoring. Our founder, drawing inspiration from generations of family artisans, envisioned a brand that would celebrate Nigerian culture on a global stage. We started in a small workshop in Ogun, with a simple mission: to create beautiful, high-quality clothing that makes people feel confident and proud of their heritage.
             </p>
             <p>
               Our name, "{BRAND_NAME}," reflects our commitment to masterful design and exceptional quality. Each garment is a testament to this connection, crafted with meticulous attention to detail and an unwavering commitment to quality.
