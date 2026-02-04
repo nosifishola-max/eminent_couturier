@@ -22,7 +22,7 @@ export default function AboutPage() {
           <div className="relative h-96 md:h-[500px] rounded-lg overflow-hidden shadow-lg">
             <Image
               src={aboutImageUrl}
-              alt="A display of colorful fabrics and tailoring tools"
+              alt="A tailor meticulously working on a piece of clothing."
               fill
               className="object-cover"
               data-ai-hint={aboutImageHint}

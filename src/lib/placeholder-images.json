@@ -27,7 +27,7 @@
     {
       "id": "product-suit",
       "description": "A modern well-tailored suit",
-      "imageUrl": "https://images.unsplash.com/photo-1613181013804-1dcba09e6a9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBzdWl0fGVufDB8fHx8MTc3MDEyMjUwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1613181013804-1dcba09e6a9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBzdWl0fGVufDB8fHx8fDE3NzAxMjIyMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "man suit"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": "product-corporate",
       "description": "Corporate wear for women",
-      "imageUrl": "https://images.unsplash.com/photo-1611432579402-7037e3e2c1e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXNpbmVzcyUyMHdvbWFufGVufDB8fHx8MTc3MDIxNjIzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1611432579402-7037e3e2c1e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXNpbmVzcyUyMHdvbWFufGVufDB8fHx8fDE3NzAyMTYyMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "business woman"
     },
     {
@@ -63,7 +63,7 @@
     {
       "id": "avatar-1",
       "description": "Customer avatar",
-      "imageUrl": "https://images.unsplash.com/photo-1557053910-d9eadeed1c58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc3MDIwMjU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1557053910-d9eadeed1c58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8fDE3NzAyMDI1ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "woman portrait"
     },
     {
@@ -75,7 +75,7 @@
     {
       "id": "about-us-image",
       "description": "Image for the about us page",
-      "imageUrl": "https://images.unsplash.com/photo-1552318997-7c4a4f4a3dec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxlJTIwdGFpbG9yfGVufDB8fHx8fDE3NzAzMjU0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1596215729705-7489703554b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWxlJTIwdGFpbG9yfGVufDB8fHx8fDE3NzAzMjU0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male tailor"
     }
   ]
