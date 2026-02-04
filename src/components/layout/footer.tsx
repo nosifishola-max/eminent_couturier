@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Mail, Phone, MessageCircle, MapPin, Scissors } from "lucide-react";
+import { BRAND_NAME, CONTACT_EMAIL } from "@/lib/constants";
 
 export function Footer() {
   return (
@@ -9,7 +10,7 @@ export function Footer() {
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center space-x-2 mb-4">
                 <Scissors className="h-6 w-6 text-primary" />
-                <span className="text-xl font-bold font-headline">Eminent couturier</span>
+                <span className="text-xl font-bold font-headline">{BRAND_NAME}</span>
             </Link>
             <p className="text-sm text-muted-foreground">Elegance, Redefined. Crafting timeless Nigerian fashion with premium fabrics and exquisite tailoring.</p>
           </div>
@@ -27,7 +28,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4 text-primary" />
-                <a href="mailto:contact@eminentcouturier.com" className="hover:text-primary transition-colors">contact@eminentcouturier.com</a>
+                <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-primary transition-colors">{CONTACT_EMAIL}</a>
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-primary" />
@@ -50,7 +51,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t pt-6 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Eminent couturier. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} {BRAND_NAME}. All Rights Reserved.</p>
         </div>
       </div>
     </footer>

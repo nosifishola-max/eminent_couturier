@@ -1,13 +1,14 @@
 import { Mail, Phone, MessageCircle, MapPin } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
+import { CONTACT_EMAIL } from "@/lib/constants";
 
 const contactDetails = [
     {
         icon: Mail,
         title: "Email Us",
-        value: "contact@eminentcouturier.com",
-        href: "mailto:contact@eminentcouturier.com",
+        value: CONTACT_EMAIL,
+        href: `mailto:${CONTACT_EMAIL}`,
         actionText: "Send an Email"
     },
     {

@@ -4,10 +4,11 @@ import { cn } from '@/lib/utils';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
+import { BRAND_NAME } from '@/lib/constants';
 
 export const metadata: Metadata = {
-  title: 'Eminent couturier | Exquisite Nigerian Fashion',
-  description: 'Discover bespoke tailoring and ready-to-wear collections from Eminent couturier. We specialize in high-quality sewing and premium fabrics for men and women.',
+  title: `${BRAND_NAME} | Exquisite Nigerian Fashion`,
+  description: `Discover bespoke tailoring and ready-to-wear collections from ${BRAND_NAME}. We specialize in high-quality sewing and premium fabrics for men and women.`,
 };
 
 export default function RootLayout({

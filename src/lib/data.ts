@@ -1,4 +1,5 @@
 import { PlaceHolderImages } from './placeholder-images';
+import { BRAND_NAME } from './constants';
 
 const findImage = (id: string) => {
   const image = PlaceHolderImages.find((img) => img.id === id);
@@ -114,7 +115,7 @@ export const reviews: Review[] = [
   {
     id: '2',
     author: 'Tunde Adeboye',
-    text: "My Agbada from Threads of Kin makes me feel like royalty. The fabric is premium and the fit is perfect.",
+    text: `My Agbada from ${BRAND_NAME} makes me feel like royalty. The fabric is premium and the fit is perfect.`,
     rating: 5,
     imageId: 'avatar-2',
   },

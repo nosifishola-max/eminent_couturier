@@ -2,6 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { getImageUrl, getImageHint } from '@/lib/data';
 import { Button } from '@/components/ui/button';
+import { BRAND_NAME } from '@/lib/constants';
 
 export default function AboutPage() {
   const aboutImageUrl = getImageUrl('about-us-image');
@@ -31,10 +32,10 @@ export default function AboutPage() {
           <div className="space-y-6 text-muted-foreground leading-relaxed">
             <h2 className="text-3xl font-bold font-headline text-foreground">From Heritage to High Fashion</h2>
             <p>
-              Eminent couturier was born from a passion for Nigeria's rich textile history and a deep respect for the art of tailoring. Our founder, drawing inspiration from generations of family artisans, envisioned a brand that would celebrate Nigerian culture on a global stage. We started in a small workshop in Lagos, with a simple mission: to create beautiful, high-quality clothing that makes people feel confident and proud of their heritage.
+              {BRAND_NAME} was born from a passion for Nigeria's rich textile history and a deep respect for the art of tailoring. Our founder, drawing inspiration from generations of family artisans, envisioned a brand that would celebrate Nigerian culture on a global stage. We started in a small workshop in Lagos, with a simple mission: to create beautiful, high-quality clothing that makes people feel confident and proud of their heritage.
             </p>
             <p>
-              Our name, "Eminent couturier," reflects our commitment to masterful design and exceptional quality. Each garment is a testament to this connection, crafted with meticulous attention to detail and an unwavering commitment to quality.
+              Our name, "{BRAND_NAME}," reflects our commitment to masterful design and exceptional quality. Each garment is a testament to this connection, crafted with meticulous attention to detail and an unwavering commitment to quality.
             </p>
           </div>
         </div>
@@ -61,7 +62,7 @@ export default function AboutPage() {
         
         <div className="text-center mt-16 md:mt-24">
             <h2 className="text-3xl font-bold font-headline">Begin Your Style Journey</h2>
-            <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">Ready to experience the Eminent couturier difference? Explore our collection or start your custom design today.</p>
+            <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">Ready to experience the {BRAND_NAME} difference? Explore our collection or start your custom design today.</p>
             <div className="flex gap-4 justify-center mt-6">
                  <Button asChild size="lg">
                     <Link href="/shop">Shop Now</Link>
