@@ -6,8 +6,8 @@ const contactDetails = [
     {
         icon: Mail,
         title: "Email Us",
-        value: "contact@eminentcourturier.com",
-        href: "mailto:contact@eminentcourturier.com",
+        value: "contact@eminentcouturier.com",
+        href: "mailto:contact@eminentcouturier.com",
         actionText: "Send an Email"
     },
     {

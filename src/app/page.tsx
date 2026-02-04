@@ -73,7 +73,7 @@ export default function Home() {
             <div>
                 <h2 className="text-3xl md:text-4xl font-bold font-headline">The Art of Tailoring</h2>
                 <p className="mt-4 text-muted-foreground leading-relaxed">
-                    At Eminent Courturier, we believe clothing is a form of self-expression. Our master tailors combine generations of Nigerian tailoring heritage with modern techniques to create garments that are not just worn, but experienced. Every stitch tells a story of quality, precision, and a deep love for the craft.
+                    At Eminent couturier, we believe clothing is a form of self-expression. Our master tailors combine generations of Nigerian tailoring heritage with modern techniques to create garments that are not just worn, but experienced. Every stitch tells a story of quality, precision, and a deep love for the craft.
                 </p>
                 <Button asChild className="mt-6" variant="link" >
                     <Link href="/about">Discover Our Story <ArrowRight className="ml-2 h-4 w-4" /></Link>
