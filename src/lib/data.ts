@@ -32,15 +32,6 @@ export const products: Product[] = [
     description: 'A regal kaftan made from the finest polished cotton, perfect for any special occasion.',
   },
   {
-    id: '2',
-    name: 'Sunset Orange Gown',
-    price: 35000,
-    imageId: 'product-dress',
-    category: 'Women',
-    sizes: ['S', 'M', 'L'],
-    description: 'A stunning evening gown with intricate beading, designed to make a statement.',
-  },
-  {
     id: '3',
     name: 'Grandeur Agbada',
     price: 75000,
@@ -59,24 +50,6 @@ export const products: Product[] = [
     description: 'A sharp, modern suit tailored to perfection for the discerning gentleman.',
   },
   {
-    id: '5',
-    name: 'Retro Charm Dress',
-    price: 28000,
-    imageId: 'product-vintage',
-    category: 'Vintage',
-    sizes: ['S', 'M', 'L'],
-    description: 'A playful vintage-inspired dress with a timeless silhouette and pattern.',
-  },
-  {
-    id: '6',
-    name: 'Chic Corporate Blouse',
-    price: 18000,
-    imageId: 'product-corporate',
-    category: 'Corporate',
-    sizes: ['S', 'M', 'L', 'XL'],
-    description: 'An elegant and versatile blouse for the modern professional woman.',
-  },
-  {
     id: '7',
     name: 'Weekend Casual Shirt',
     price: 15000,
@@ -84,15 +57,6 @@ export const products: Product[] = [
     category: 'Casual',
     sizes: ['M', 'L', 'XL'],
     description: 'A comfortable yet stylish casual shirt, perfect for your weekend outings.'
-  },
-  {
-    id: '8',
-    name: 'Ankara Print Skirt',
-    price: 19500,
-    imageId: 'product-dress',
-    category: 'Women',
-    sizes: ['S', 'M', 'L'],
-    description: 'A vibrant Ankara print high-waist skirt that blends tradition with modern style.'
   }
 ];
 
@@ -106,25 +70,11 @@ export type Review = {
 
 export const reviews: Review[] = [
   {
-    id: '1',
-    author: 'Aisha Bello',
-    text: 'The quality and attention to detail are just impeccable. My custom dress was everything I dreamed of!',
-    rating: 5,
-    imageId: 'avatar-1',
-  },
-  {
     id: '2',
     author: 'Tunde Adeboye',
     text: `My Agbada from ${BRAND_NAME} makes me feel like royalty. The fabric is premium and the fit is perfect.`,
     rating: 5,
     imageId: 'avatar-2',
-  },
-  {
-    id: '3',
-    author: 'Chioma Nwosu',
-    text: "I bought a ready-made dress for a wedding and got so many compliments. Fast delivery and excellent service!",
-    rating: 4,
-    imageId: 'avatar-1',
   },
     {
     id: '4',
