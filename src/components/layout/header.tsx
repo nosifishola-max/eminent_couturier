@@ -53,7 +53,7 @@ export function Header() {
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Scissors className="h-6 w-6 text-primary" />
-            <span className="font-bold font-headline">Threads of Kin</span>
+            <span className="font-bold font-headline">Eminent Courturier</span>
           </Link>
           <nav className="hidden items-center space-x-6 md:flex">
             <NavLinks />
@@ -70,7 +70,7 @@ export function Header() {
             <SheetContent side="left" className="pr-0">
                 <Link href="/" className="mr-6 flex items-center space-x-2 mb-6">
                     <Scissors className="h-6 w-6 text-primary" />
-                    <span className="font-bold font-headline">Threads of Kin</span>
+                    <span className="font-bold font-headline">Eminent Courturier</span>
                 </Link>
               <nav className="flex flex-col space-y-4">
                 <NavLinks className="text-lg"/>

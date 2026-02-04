@@ -6,8 +6,8 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'Threads of Kin | Exquisite Nigerian Fashion',
-  description: 'Discover bespoke tailoring and ready-to-wear collections from Threads of Kin. We specialize in high-quality sewing and premium fabrics for men and women.',
+  title: 'Eminent Courturier | Exquisite Nigerian Fashion',
+  description: 'Discover bespoke tailoring and ready-to-wear collections from Eminent Courturier. We specialize in high-quality sewing and premium fabrics for men and women.',
 };
 
 export default function RootLayout({

@@ -6,8 +6,8 @@ const contactDetails = [
     {
         icon: Mail,
         title: "Email Us",
-        value: "contact@threadsofkin.com",
-        href: "mailto:contact@threadsofkin.com",
+        value: "contact@eminentcourturier.com",
+        href: "mailto:contact@eminentcourturier.com",
         actionText: "Send an Email"
     },
     {

@@ -31,10 +31,10 @@ export default function AboutPage() {
           <div className="space-y-6 text-muted-foreground leading-relaxed">
             <h2 className="text-3xl font-bold font-headline text-foreground">From Heritage to High Fashion</h2>
             <p>
-              Threads of Kin was born from a passion for Nigeria's rich textile history and a deep respect for the art of tailoring. Our founder, drawing inspiration from generations of family artisans, envisioned a brand that would celebrate Nigerian culture on a global stage. We started in a small workshop in Lagos, with a simple mission: to create beautiful, high-quality clothing that makes people feel confident and proud of their heritage.
+              Eminent Courturier was born from a passion for Nigeria's rich textile history and a deep respect for the art of tailoring. Our founder, drawing inspiration from generations of family artisans, envisioned a brand that would celebrate Nigerian culture on a global stage. We started in a small workshop in Lagos, with a simple mission: to create beautiful, high-quality clothing that makes people feel confident and proud of their heritage.
             </p>
             <p>
-              Our name, "Threads of Kin," reflects our belief that clothing connects us—to our roots, to our community, and to each other. Each garment is a testament to this connection, crafted with meticulous attention to detail and an unwavering commitment to quality.
+              Our name, "Eminent Courturier," reflects our commitment to masterful design and exceptional quality. Each garment is a testament to this connection, crafted with meticulous attention to detail and an unwavering commitment to quality.
             </p>
           </div>
         </div>
@@ -61,7 +61,7 @@ export default function AboutPage() {
         
         <div className="text-center mt-16 md:mt-24">
             <h2 className="text-3xl font-bold font-headline">Begin Your Style Journey</h2>
-            <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">Ready to experience the Threads of Kin difference? Explore our collection or start your custom design today.</p>
+            <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">Ready to experience the Eminent Courturier difference? Explore our collection or start your custom design today.</p>
             <div className="flex gap-4 justify-center mt-6">
                  <Button asChild size="lg">
                     <Link href="/shop">Shop Now</Link>
