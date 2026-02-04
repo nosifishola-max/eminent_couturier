@@ -14,15 +14,15 @@ const contactDetails = [
     {
         icon: Phone,
         title: "Call Us",
-        value: "+234 801 234 5678",
-        href: "tel:+2348012345678",
+        value: "+234 8102134389",
+        href: "tel:+2348102134389",
         actionText: "Make a Call"
     },
     {
         icon: MessageCircle,
         title: "WhatsApp",
         value: "Chat with us",
-        href: "https://wa.me/2348012345678",
+        href: "https://wa.me/2348102134389",
         actionText: "Start a Chat"
     },
 ];
@@ -60,7 +60,7 @@ export default function ContactPage() {
             <h2 className="text-3xl font-bold font-headline mb-4">Visit Our Studio</h2>
             <div className="flex items-center justify-center gap-2 text-muted-foreground">
                 <MapPin className="h-5 w-5 text-primary" />
-                <span>123 Fashion Avenue, Lekki Phase 1, Lagos, Nigeria</span>
+                <span>Federal housing RD, Olomore, Abeokuta, ogun.</span>
             </div>
             <div className="mt-6 rounded-lg overflow-hidden h-80 bg-muted flex items-center justify-center">
                <p className="text-muted-foreground">[Map Placeholder]</p>

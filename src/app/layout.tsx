@@ -5,10 +5,11 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 import { BRAND_NAME } from '@/lib/constants';
+import { FirebaseClientProvider } from '@/firebase';
 
 export const metadata: Metadata = {
   title: `${BRAND_NAME} | Exquisite Nigerian Fashion`,
-  description: `Discover bespoke tailoring and ready-to-wear collections from ${BRAND_NAME}. We specialize in high-quality sewing and premium fabrics for men and women.`,
+  description: `... connecting a delectable fashion style with lifestyle.`,
 };
 
 export default function RootLayout({
@@ -26,10 +27,12 @@ export default function RootLayout({
       <body className={cn(
         "min-h-screen bg-background font-body antialiased flex flex-col"
       )}>
-        <Header />
-        <main className="flex-grow">{children}</main>
-        <Footer />
-        <Toaster />
+        <FirebaseClientProvider>
+          <Header />
+          <main className="flex-grow">{children}</main>
+          <Footer />
+          <Toaster />
+        </FirebaseClientProvider>
       </body>
     </html>
   );

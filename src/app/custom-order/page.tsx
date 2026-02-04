@@ -5,6 +5,8 @@ import { useForm } from "react-hook-form"
 import * as z from "zod"
 import { format } from "date-fns"
 import { Calendar as CalendarIcon } from "lucide-react"
+import { collection, addDoc } from "firebase/firestore";
+import { ref, uploadString, getDownloadURL } from "firebase/storage";
 
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
@@ -26,6 +28,8 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { Calendar } from "@/components/ui/calendar"
 import { Checkbox } from "@/components/ui/checkbox"
+import { useFirebase } from "@/firebase"
+import { addDocumentNonBlocking } from "@/firebase"
 
 
 const formSchema = z.object({
@@ -104,6 +108,7 @@ type FormValues = z.infer<typeof formSchema>
 
 export default function CustomOrderPage() {
   const { toast } = useToast()
+  const { firestore, storage } = useFirebase();
 
   const form = useForm<FormValues>({
     resolver: zodResolver(formSchema),
@@ -143,13 +148,62 @@ export default function CustomOrderPage() {
   const outfitType = form.watch("outfitType");
   const fabricType = form.watch("fabricType");
 
-  function onSubmit(values: FormValues) {
-    console.log(values)
-    toast({
-      title: "Measurements Submitted! 🎉",
-      description: "Thank you for your custom order request. We will review the details and get back to you shortly.",
-    })
-    form.reset()
+  async function onSubmit(values: FormValues) {
+    if (!firestore) {
+        toast({
+            variant: "destructive",
+            title: "Uh oh! Something went wrong.",
+            description: "Could not connect to the database. Please try again later.",
+        });
+        return;
+    }
+
+    try {
+        let designReferenceUrl = "";
+        const file = values.designReference?.[0];
+
+        if (file && storage) {
+            const reader = new FileReader();
+            reader.readAsDataURL(file);
+            reader.onload = async () => {
+                const dataUrl = reader.result as string;
+                const storageRef = ref(storage, `design-references/${Date.now()}_${file.name}`);
+                const snapshot = await uploadString(storageRef, dataUrl, 'data_url');
+                designReferenceUrl = await getDownloadURL(snapshot.ref);
+                saveData(values, designReferenceUrl);
+            }
+        } else {
+            saveData(values, designReferenceUrl);
+        }
+
+    } catch (e: any) {
+        console.error("Error submitting form: ", e);
+        toast({
+            variant: "destructive",
+            title: "Uh oh! Something went wrong.",
+            description: "There was a problem submitting your request. Please try again.",
+        });
+    }
+  }
+
+  async function saveData(values: FormValues, designReferenceUrl: string) {
+      if (!firestore) return;
+      const { designReference, ...restOfValues } = values;
+      const docData = {
+          ...restOfValues,
+          deliveryDate: values.deliveryDate ? format(values.deliveryDate, "PPP") : "Not specified",
+          designReferenceUrl: designReferenceUrl,
+          orderDate: new Date(),
+          status: "New",
+      };
+
+      await addDocumentNonBlocking(collection(firestore, "customOrders"), docData);
+
+      toast({
+        title: "Measurements Submitted! 🎉",
+        description: "Thank you for your custom order request. We will review the details and get back to you shortly.",
+      })
+      form.reset()
   }
 
   return (
@@ -370,11 +424,22 @@ export default function CustomOrderPage() {
                 <FormField control={form.control} name="colorPreference" render={({ field }) => (
                     <FormItem><FormLabel>Color Preference</FormLabel><FormControl><Input placeholder="e.g., Navy Blue, Emerald Green" {...field} /></FormControl><FormMessage /></FormItem>
                 )} />
-                <FormField control={form.control} name="designReference" render={({ field }) => (
+                 <FormField
+                    control={form.control}
+                    name="designReference"
+                    render={({ field: { onChange, value, ...rest } }) => (
                     <FormItem>
                         <FormLabel>Design Reference Upload</FormLabel>
                         <FormControl>
-                            <Input type="file" accept="image/*" className="pt-2" />
+                            <Input 
+                                type="file" 
+                                accept="image/*" 
+                                className="pt-2"
+                                onChange={(e) => {
+                                    onChange(e.target.files);
+                                }}
+                                {...rest}
+                            />
                         </FormControl>
                         <FormDescription>Upload an image of your desired design.</FormDescription>
                         <FormMessage />

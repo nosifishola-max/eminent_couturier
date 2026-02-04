@@ -12,7 +12,7 @@ export function Footer() {
                 <Scissors className="h-6 w-6 text-primary" />
                 <span className="text-xl font-bold font-headline">{BRAND_NAME}</span>
             </Link>
-            <p className="text-sm text-muted-foreground">Elegance, Redefined. Crafting timeless Nigerian fashion with premium fabrics and exquisite tailoring.</p>
+            <p className="text-sm text-muted-foreground">... connecting a delectable fashion style with lifestyle.</p>
           </div>
           <div>
             <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
@@ -32,15 +32,15 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-4 w-4 text-primary" />
-                <a href="tel:+2348012345678" className="hover:text-primary transition-colors">+234 801 234 5678</a>
+                <a href="tel:+2348102134389" className="hover:text-primary transition-colors">+234 8102134389</a>
               </li>
               <li className="flex items-center gap-2">
                 <MessageCircle className="h-4 w-4 text-primary" />
-                <a href="https://wa.me/2348012345678" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">WhatsApp</a>
+                <a href="https://wa.me/2348102134389" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">WhatsApp</a>
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 text-primary mt-1" />
-                <span>123 Fashion Avenue, Lagos, Nigeria</span>
+                <span>Federal housing RD, Olomore, Abeokuta, ogun.</span>
               </li>
             </ul>
           </div>
