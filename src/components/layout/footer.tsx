@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, Phone, MessageCircle, MapPin, SewingPinIcon } from "lucide-react";
+import { Mail, Phone, MessageCircle, MapPin, Scissors } from "lucide-react";
 
 export function Footer() {
   return (
@@ -8,7 +8,7 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center space-x-2 mb-4">
-                <SewingPinIcon className="h-6 w-6 text-primary" />
+                <Scissors className="h-6 w-6 text-primary" />
                 <span className="text-xl font-bold font-headline">Threads of Kin</span>
             </Link>
             <p className="text-sm text-muted-foreground">Elegance, Redefined. Crafting timeless Nigerian fashion with premium fabrics and exquisite tailoring.</p>

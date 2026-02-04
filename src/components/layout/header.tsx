@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, SewingPinIcon } from "lucide-react";
+import { Menu, X, Scissors } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
@@ -52,7 +52,7 @@ export function Header() {
       <div className="container flex h-16 items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <SewingPinIcon className="h-6 w-6 text-primary" />
+            <Scissors className="h-6 w-6 text-primary" />
             <span className="font-bold font-headline">Threads of Kin</span>
           </Link>
           <nav className="hidden items-center space-x-6 md:flex">
@@ -69,7 +69,7 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="left" className="pr-0">
                 <Link href="/" className="mr-6 flex items-center space-x-2 mb-6">
-                    <SewingPinIcon className="h-6 w-6 text-primary" />
+                    <Scissors className="h-6 w-6 text-primary" />
                     <span className="font-bold font-headline">Threads of Kin</span>
                 </Link>
               <nav className="flex flex-col space-y-4">
