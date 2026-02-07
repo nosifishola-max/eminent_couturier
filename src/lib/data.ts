@@ -30,14 +30,6 @@ export const products: Product[] = [
     description: 'A regal kaftan made from the finest polished cotton, perfect for any special occasion.',
   },
   {
-    id: '3',
-    name: 'Grandeur Agbada',
-    imageId: 'product-agbada',
-    category: 'Traditional',
-    sizes: ['Free Size'],
-    description: 'A majestic three-piece Agbada, hand-embroidered with traditional motifs.',
-  },
-  {
     id: '4',
     name: 'Executive Power Suit',
     imageId: 'product-suit',
