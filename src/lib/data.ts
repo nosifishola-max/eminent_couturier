@@ -14,9 +14,8 @@ const findImageHint = (id: string) => {
 export type Product = {
   id: string;
   name: string;
-  price: number;
   imageId: string;
-  category: 'Men' | 'Women' | 'Traditional' | 'Corporate' | 'Casual' | 'Vintage';
+  category: 'Men' | 'Traditional' | 'Corporate' | 'Casual' | 'Vintage';
   sizes: string[];
   description: string;
 };
@@ -25,7 +24,6 @@ export const products: Product[] = [
   {
     id: '1',
     name: 'Royal Blue Kaftan',
-    price: 25000,
     imageId: 'product-kaftan',
     category: 'Men',
     sizes: ['M', 'L', 'XL'],
@@ -34,7 +32,6 @@ export const products: Product[] = [
   {
     id: '3',
     name: 'Grandeur Agbada',
-    price: 75000,
     imageId: 'product-agbada',
     category: 'Traditional',
     sizes: ['Free Size'],
@@ -43,7 +40,6 @@ export const products: Product[] = [
   {
     id: '4',
     name: 'Executive Power Suit',
-    price: 60000,
     imageId: 'product-suit',
     category: 'Corporate',
     sizes: ['M', 'L', 'XL', 'XXL'],
@@ -52,11 +48,50 @@ export const products: Product[] = [
   {
     id: '7',
     name: 'Weekend Casual Shirt',
-    price: 15000,
     imageId: 'product-kaftan',
     category: 'Casual',
     sizes: ['M', 'L', 'XL'],
     description: 'A comfortable yet stylish casual shirt, perfect for your weekend outings.'
+  },
+  {
+    id: '8',
+    name: 'Azure & Gold Agbada',
+    imageId: 'agbada-blue-gold',
+    category: 'Traditional',
+    sizes: ['Free Size'],
+    description: 'Stunning blue agbada with intricate gold embroidery.'
+  },
+  {
+    id: '9',
+    name: 'Ivory & Gold Agbada',
+    imageId: 'agbada-white-gold',
+    category: 'Traditional',
+    sizes: ['Free Size'],
+    description: 'Pristine white agbada complemented by rich gold patterns.'
+  },
+  {
+    id: '10',
+    name: 'Onyx & Gold Agbada',
+    imageId: 'agbada-black-gold',
+    category: 'Traditional',
+    sizes: ['Free Size'],
+    description: 'A bold black agbada with striking gold embroidery details.'
+  },
+  {
+    id: '11',
+    name: 'Earthen Tone Agbada',
+    imageId: 'agbada-brown',
+    category: 'Traditional',
+    sizes: ['Free Size'],
+    description: 'A sophisticated brown agbada, perfect for a subtle and classy look.'
+  },
+  {
+    id: '12',
+    name: 'White Patterned Agbada',
+    imageId: 'agbada-white-pattern',
+    category: 'Traditional',
+    sizes: ['Free Size'],
+    description: 'An elegant white agbada featuring a unique, subtle pattern.'
   }
 ];
 

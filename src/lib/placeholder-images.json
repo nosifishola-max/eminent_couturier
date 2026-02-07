@@ -13,12 +13,6 @@
       "imageHint": "kaftan clothing"
     },
     {
-      "id": "product-dress",
-      "description": "A beautiful ready-made dress",
-      "imageUrl": "https://images.unsplash.com/photo-1547697933-66bcb20f114a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlbGVnYW50JTIwZHJlc3N8ZW58MHx8fHwxNzcwMjA5NTA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "elegant dress"
-    },
-    {
       "id": "product-agbada",
       "description": "A traditional Agbada outfit",
       "imageUrl": "https://images.unsplash.com/photo-1763823183722-bba1c4f14c4f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhZ2JhZGElMjBtYW58ZW58MHx8fHwxNzcwMjMwODQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -31,16 +25,34 @@
       "imageHint": "man suit"
     },
     {
-      "id": "product-vintage",
-      "description": "A vintage style outfit",
-      "imageUrl": "https://images.unsplash.com/photo-1652267389101-553eced76024?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx2aW50YWdlJTIwZmFzaGlvbnxlbnwwfHx8fDE3NzAxNTQ3NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "vintage fashion"
+      "id": "agbada-blue-gold",
+      "description": "Blue and gold agbada",
+      "imageUrl": "https://image2url.com/r2/default/images/1770467108875-80bf2a23-0d04-4364-a7ba-a942aa134674.jpg",
+      "imageHint": "blue agbada"
     },
     {
-      "id": "product-corporate",
-      "description": "Corporate wear for women",
-      "imageUrl": "https://images.unsplash.com/photo-1611432579402-7037e3e2c1e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxidXNpbmVzcyUyMHdvbWFufGVufDB8fHx8fDE3NzAyMTYyMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "business woman"
+      "id": "agbada-white-gold",
+      "description": "White and gold agbada",
+      "imageUrl": "https://image2url.com/r2/default/images/1770467127465-b3f985bd-ba75-4ccf-91f2-2e27ddd7ea5f.jpg",
+      "imageHint": "white agbada"
+    },
+    {
+      "id": "agbada-black-gold",
+      "description": "Black and gold agbada",
+      "imageUrl": "https://image2url.com/r2/default/images/1770467142125-232f5223-8be4-41f1-8bd7-6627009451a1.jpg",
+      "imageHint": "black agbada"
+    },
+    {
+      "id": "agbada-brown",
+      "description": "Brown agbada",
+      "imageUrl": "https://image2url.com/r2/default/images/1770467157633-c46c9208-7c72-458a-b028-815a819242af.jpg",
+      "imageHint": "brown agbada"
+    },
+    {
+      "id": "agbada-white-pattern",
+      "description": "White agbada with patterns",
+      "imageUrl": "https://image2url.com/r2/default/images/1770467173414-20c21197-ee44-4bd3-9a22-a06cd0a325e1.jpg",
+      "imageHint": "patterned agbada"
     },
     {
       "id": "fabric-silk",
