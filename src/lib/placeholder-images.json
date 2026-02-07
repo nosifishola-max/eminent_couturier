@@ -3,67 +3,67 @@
     {
       "id": "hero-image",
       "description": "Elegant fashion shot for hero section",
-      "imageUrl": "https://images.unsplash.com/photo-1597874288523-661726a7f8cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNDE5ODJ8MHwxfHNlYXJjaHwxfHxuaWdlcmlhbiUyMG1hbiUyMGZhc2hpb258ZW58MHx8fHwxNzcxNzE2ODgxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1617137968427-4dd47d311500?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNDE5ODJ8MHwxfHNlYXJjaHwzfHxuaWdlcmlhbiUyMG1hbiUyMGZhc2hpb258ZW58MHx8fHwxNzE3MjE3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male fashion"
     },
     {
       "id": "agbada-blue-gold",
       "description": "Blue and gold agbada",
-      "imageUrl": "https://image2url.com/r2/default/images/1770467108875-80bf2a23-0d04-4364-a7ba-a942aa134674.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1663044022903-caa195cb5b2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxibHVlJTIwYWdiYWRhfGVufDB8fHx8MTc3MDQ3NjYzMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "blue agbada"
     },
     {
       "id": "agbada-white-gold",
       "description": "White and gold agbada",
-      "imageUrl": "https://image2url.com/r2/default/images/1770467127465-b3f985bd-ba75-4ccf-91f2-2e27ddd7ea5f.jpg",
+      "imageUrl": "https://picsum.photos/seed/agbada-white-gold/600/800",
       "imageHint": "white agbada"
     },
     {
       "id": "agbada-black-gold",
       "description": "Black and gold agbada",
-      "imageUrl": "https://image2url.com/r2/default/images/1770467142125-232f5223-8be4-41f1-8bd7-6627009451a1.jpg",
+      "imageUrl": "https://picsum.photos/seed/agbada-black-gold/600/800",
       "imageHint": "black agbada"
     },
     {
       "id": "agbada-brown",
       "description": "Brown agbada",
-      "imageUrl": "https://image2url.com/r2/default/images/1770467157633-c46c9208-7c72-458a-b028-815a819242af.jpg",
+      "imageUrl": "https://picsum.photos/seed/agbada-brown/600/800",
       "imageHint": "brown agbada"
     },
     {
       "id": "agbada-white-pattern",
       "description": "White agbada with patterns",
-      "imageUrl": "https://image2url.com/r2/default/images/1770467173414-20c21197-ee44-4bd3-9a22-a06cd0a325e1.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1763823132521-72f373850de2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXR0ZXJuZWQlMjBhZ2JhZGF8ZW58MHx8fHwxNzcwNDc2NjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "patterned agbada"
     },
     {
       "id": "native-cap-red-gold",
       "description": "Red and gold native cap",
-      "imageUrl": "https://image2url.com/r2/default/images/1770475223340-6a6127b0-c410-417e-ad2f-fac753bea5a9.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1591735209398-8f4deca1d6da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyZWQlMjBjYXB8ZW58MHx8fHwxNzcwNDc2NjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "red cap"
     },
     {
       "id": "native-cap-black-intricate",
       "description": "Black intricate native cap",
-      "imageUrl": "https://image2url.com/r2/default/images/1770475211656-8ce53900-b2bc-41cb-8a53-cc3ecb4b6f8e.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1625753196225-a40c998c7aa9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibGFjayUyMGNhcHxlbnwwfHx8fDE3NzA0NTQ0MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "black cap"
     },
     {
       "id": "native-cap-white-gold-swirl",
       "description": "White and gold swirl native cap",
-      "imageUrl": "https://image2url.com/r2/default/images/1770475201440-0ee61ed3-3562-4418-98bf-c6ce3dfe00c0.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1534303187781-59b6aa009e6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMGNhcHxlbnwwfHx8fDE3NzA0NzY2MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "white cap"
     },
     {
       "id": "native-cap-blue-silver",
       "description": "Blue and silver native cap",
-      "imageUrl": "https://image2url.com/r2/default/images/1770475190671-31da6fd1-cc8c-4bd0-9449-f8d22cedd02b.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1715073356926-c5d624f20f16?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibHVlJTIwY2FwfGVufDB8fHx8MTc3MDQ3NjYzMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "blue cap"
     },
     {
       "id": "native-cap-black-simple",
       "description": "Simple black native cap",
-      "imageUrl": "https://image2url.com/r2/default/images/1770475181060-d5321a82-59ac-440a-9b3a-4c3d7eeaa1ef.jpg",
+      "imageUrl": "https://images.unsplash.com/photo-1640614315283-c8321e845dad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxibGFjayUyMGNhcHxlbnwwfHx8fDE3NzA0NTQ0MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "black cap"
     },
     {

@@ -1,9 +1,11 @@
+
 import Link from 'next/link';
 import Image from 'next/image';
 import type { Product } from '@/lib/data';
 import { getImageUrl, getImageHint } from '@/lib/data';
 import { Card, CardContent, CardFooter, CardHeader } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
+import { cn } from '@/lib/utils';
 
 type ProductCardProps = {
   product: Product;
@@ -12,13 +14,14 @@ type ProductCardProps = {
 export function ProductCard({ product }: ProductCardProps) {
   const imageUrl = getImageUrl(product.imageId);
   const imageHint = getImageHint(product.imageId);
-  const isTraditional = product.category === 'Traditional';
+  const hasImage = product.imageId && imageUrl;
+  const aspectRatio = product.category === 'Native Cap' ? 'aspect-square' : 'aspect-[4/5]';
 
   return (
     <Card className="flex flex-col overflow-hidden transition-transform duration-300 ease-in-out hover:shadow-xl hover:-translate-y-1">
-      {isTraditional && (
+      {hasImage && (
         <CardHeader className="p-0">
-          <div className="aspect-[4/5] relative">
+          <div className={cn("relative", aspectRatio)}>
             <Image
               src={imageUrl}
               alt={product.name}
