@@ -22,38 +22,6 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    id: '1',
-    name: 'Royal Blue Kaftan',
-    imageId: 'product-kaftan',
-    category: 'Men',
-    sizes: ['M', 'L', 'XL'],
-    description: 'A regal kaftan made from the finest polished cotton, perfect for any special occasion.',
-  },
-  {
-    id: '4',
-    name: 'Executive Power Suit',
-    imageId: 'product-suit',
-    category: 'Corporate',
-    sizes: ['M', 'L', 'XL', 'XXL'],
-    description: 'A sharp, modern suit tailored to perfection for the discerning gentleman.',
-  },
-  {
-    id: '7',
-    name: 'Weekend Casual Shirt',
-    imageId: 'product-kaftan',
-    category: 'Casual',
-    sizes: ['M', 'L', 'XL'],
-    description: 'A comfortable yet stylish casual shirt, perfect for your weekend outings.'
-  },
-  {
-    id: '8',
-    name: 'Azure & Gold Agbada',
-    imageId: 'agbada-blue-gold',
-    category: 'Traditional',
-    sizes: ['Free Size'],
-    description: 'Stunning blue agbada with intricate gold embroidery.'
-  },
-  {
     id: '9',
     name: 'Ivory & Gold Agbada',
     imageId: 'agbada-white-gold',

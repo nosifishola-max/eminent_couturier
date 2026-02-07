@@ -7,18 +7,6 @@
       "imageHint": "fashion model"
     },
     {
-      "id": "product-kaftan",
-      "description": "A stylish kaftan",
-      "imageUrl": "https://images.unsplash.com/photo-1758551465157-7d4ae9985169?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxrYWZ0YW4lMjBjbG90aGluZ3xlbnwwfHx8fDE3NzAyMzA4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "kaftan clothing"
-    },
-    {
-      "id": "product-suit",
-      "description": "A modern well-tailored suit",
-      "imageUrl": "https://images.unsplash.com/photo-1613181013804-1dcba09e6a9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYW4lMjBzdWl0fGVufDB8fHx8fDE3NzAxMjIyMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "man suit"
-    },
-    {
       "id": "agbada-blue-gold",
       "description": "Blue and gold agbada",
       "imageUrl": "https://image2url.com/r2/default/images/1770467108875-80bf2a23-0d04-4364-a7ba-a942aa134674.jpg",
