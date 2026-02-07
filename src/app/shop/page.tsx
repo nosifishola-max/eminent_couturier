@@ -5,7 +5,7 @@ import { products, type Product } from '@/lib/data';
 import { ProductCard } from '@/components/product-card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
-const categories = ['All', 'Traditional'];
+const categories = ['All', 'Traditional', 'Native Cap'];
 
 export default function ShopPage() {
   const [selectedCategory, setSelectedCategory] = useState('All');
@@ -30,7 +30,7 @@ export default function ShopPage() {
 
       <Tabs value={selectedCategory} onValueChange={setSelectedCategory} className="w-full">
         <div className="flex justify-center mb-8">
-          <TabsList className="grid w-full max-w-xs grid-cols-2 h-auto">
+          <TabsList className="grid w-full max-w-sm grid-cols-3 h-auto">
             {categories.map((category) => (
               <TabsTrigger key={category} value={category}>{category}</TabsTrigger>
             ))}

@@ -15,7 +15,7 @@ export type Product = {
   id: string;
   name: string;
   imageId: string;
-  category: 'Men' | 'Traditional' | 'Corporate' | 'Casual' | 'Vintage';
+  category: 'Traditional' | 'Native Cap';
   sizes: string[];
   description: string;
 };
@@ -52,6 +52,46 @@ export const products: Product[] = [
     category: 'Traditional',
     sizes: ['Free Size'],
     description: 'An elegant white agbada featuring a unique, subtle pattern.'
+  },
+  {
+    id: 'cap-1',
+    name: 'Asake Style Red Cap',
+    imageId: 'native-cap-red-gold',
+    category: 'Native Cap',
+    sizes: ['One Size'],
+    description: 'A vibrant red native cap with striking gold embroidery, embodying a bold and regal look.'
+  },
+  {
+    id: 'cap-2',
+    name: 'Oga Black Aso-Oke Cap',
+    imageId: 'native-cap-black-intricate',
+    category: 'Native Cap',
+    sizes: ['One Size'],
+    description: 'An intricately designed black Aso-Oke cap, perfect for making a sophisticated statement.'
+  },
+  {
+    id: 'cap-3',
+    name: 'Classic White & Gold Swirl Cap',
+    imageId: 'native-cap-white-gold-swirl',
+    category: 'Native Cap',
+    sizes: ['One Size'],
+    description: 'A timeless white cap featuring an elegant gold swirl design, suitable for any grand occasion.'
+  },
+  {
+    id: 'cap-4',
+    name: 'Royal Blue & Silver Cap',
+    imageId: 'native-cap-blue-silver',
+    category: 'Native Cap',
+    sizes: ['One Size'],
+    description: 'A majestic royal blue cap detailed with fine silver embroidery for a distinguished appearance.'
+  },
+  {
+    id: 'cap-5',
+    name: 'Minimalist Black Fila',
+    imageId: 'native-cap-black-simple',
+    category: 'Native Cap',
+    sizes: ['One Size'],
+    description: 'A simple yet elegant black Fila, versatile for both casual and formal traditional wear.'
   }
 ];
 

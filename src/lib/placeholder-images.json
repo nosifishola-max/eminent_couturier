@@ -37,6 +37,36 @@
       "imageHint": "patterned agbada"
     },
     {
+      "id": "native-cap-red-gold",
+      "description": "Red and gold native cap",
+      "imageUrl": "https://image2url.com/r2/default/images/1770475223340-6a6127b0-c410-417e-ad2f-fac753bea5a9.jpg",
+      "imageHint": "red cap"
+    },
+    {
+      "id": "native-cap-black-intricate",
+      "description": "Black intricate native cap",
+      "imageUrl": "https://image2url.com/r2/default/images/1770475211656-8ce53900-b2bc-41cb-8a53-cc3ecb4b6f8e.jpg",
+      "imageHint": "black cap"
+    },
+    {
+      "id": "native-cap-white-gold-swirl",
+      "description": "White and gold swirl native cap",
+      "imageUrl": "https://image2url.com/r2/default/images/1770475201440-0ee61ed3-3562-4418-98bf-c6ce3dfe00c0.jpg",
+      "imageHint": "white cap"
+    },
+    {
+      "id": "native-cap-blue-silver",
+      "description": "Blue and silver native cap",
+      "imageUrl": "https://image2url.com/r2/default/images/1770475190671-31da6fd1-cc8c-4bd0-9449-f8d22cedd02b.jpg",
+      "imageHint": "blue cap"
+    },
+    {
+      "id": "native-cap-black-simple",
+      "description": "Simple black native cap",
+      "imageUrl": "https://image2url.com/r2/default/images/1770475181060-d5321a82-59ac-440a-9b3a-4c3d7eeaa1ef.jpg",
+      "imageHint": "black cap"
+    },
+    {
       "id": "fabric-silk",
       "description": "Smooth silk fabric",
       "imageUrl": "https://images.unsplash.com/photo-1594734415578-00fc9540929b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaWxrJTIwdGV4dHVyZXxlbnwwfHx8fDE3NzAyMjEwMTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
