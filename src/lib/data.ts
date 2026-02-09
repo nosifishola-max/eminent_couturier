@@ -22,20 +22,12 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    id: 'agbada-1',
-    name: 'Sky Blue Agbada',
-    imageId: 'agbada-img-1',
-    category: 'Traditional',
-    sizes: ['Free Size'],
-    description: 'Elegant sky blue agbada with fine embroidery.'
-  },
-  {
     id: 'agbada-2',
     name: 'Regal Blue Agbada',
     imageId: 'agbada-img-2',
     category: 'Traditional',
     sizes: ['Free Size'],
-    description: 'A deep blue agbada for a regal and commanding presence.'
+    description: 'Command attention in this deep royal blue Agbada. Its rich hue and classic, flowing silhouette create an aura of royalty and power.'
   },
   {
     id: 'agbada-3',
@@ -43,7 +35,7 @@ export const products: Product[] = [
     imageId: 'agbada-img-3',
     category: 'Traditional',
     sizes: ['Free Size'],
-    description: 'A timeless cream-colored agbada, perfect for any occasion.'
+    description: 'Timeless and versatile, this classic cream Agbada is a wardrobe essential. The clean lines and immaculate tailoring offer a look of pure, understated elegance.'
   },
   {
     id: 'agbada-4',
@@ -51,7 +43,7 @@ export const products: Product[] = [
     imageId: 'agbada-img-4',
     category: 'Traditional',
     sizes: ['Free Size'],
-    description: 'Rich maroon agbada with intricate patterns.'
+    description: 'Make a bold statement with this rich maroon Agbada, featuring intricate, contrasting patterns for a look that is both traditional and contemporary.'
   },
   {
     id: 'agbada-5',
@@ -59,7 +51,7 @@ export const products: Product[] = [
     imageId: 'agbada-img-5',
     category: 'Traditional',
     sizes: ['Free Size'],
-    description: 'A modern and sleek charcoal grey agbada.'
+    description: 'Modern sophistication defines this charcoal grey Agbada. The sleek, dark fabric combined with a flawless cut offers a sharp, contemporary take on a timeless classic.'
   },
   {
     id: 'cap-1',
@@ -67,7 +59,7 @@ export const products: Product[] = [
     imageId: 'cap-img-1',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'A beautifully crafted cap with intricate gold and black details.'
+    description: 'Crown your attire with this exquisite black cap, featuring dense, intricate gold embroidery that signifies prestige and style.'
   },
   {
     id: 'cap-2',
@@ -75,7 +67,7 @@ export const products: Product[] = [
     imageId: 'cap-img-2',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'Feel like royalty with this stunning purple and gold cap.'
+    description: 'Exude royalty with this majestic purple cap. Lavish gold embroidery swirls across the rich fabric, creating a look of opulence and high status.'
   },
   {
     id: 'cap-3',
@@ -83,7 +75,7 @@ export const products: Product[] = [
     imageId: 'cap-img-3',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'A stylish blue cap accented with fine silver lines.'
+    description: 'This deep blue cap is beautifully accented with fine, geometric silver embroidery, offering a crisp and distinguished look.'
   },
   {
     id: 'cap-4',
@@ -91,7 +83,7 @@ export const products: Product[] = [
     imageId: 'cap-img-4',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'A cap with a unique woven texture in earthy tones.'
+    description: 'Celebrate natural textures with this uniquely woven cap. The rich, earthy brown tones provide a look that is both grounded and exceptionally stylish.'
   },
   {
     id: 'cap-5',
@@ -99,7 +91,7 @@ export const products: Product[] = [
     imageId: 'cap-img-5',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'An eye-catching cap with a dynamic golden swirl pattern.'
+    description: 'Capture the eye with this dynamic black cap. A bold, golden swirl pattern dominates the design, creating a sense of movement and artistic flair.'
   }
 ];
 
