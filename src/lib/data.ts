@@ -22,76 +22,84 @@ export type Product = {
 
 export const products: Product[] = [
   {
-    id: '9',
-    name: 'Ivory & Gold Agbada',
-    imageId: 'agbada-white-gold',
+    id: 'agbada-1',
+    name: 'Sky Blue Agbada',
+    imageId: 'agbada-img-1',
     category: 'Traditional',
     sizes: ['Free Size'],
-    description: 'Pristine white agbada complemented by rich gold patterns.'
+    description: 'Elegant sky blue agbada with fine embroidery.'
   },
   {
-    id: '10',
-    name: 'Onyx & Gold Agbada',
-    imageId: 'agbada-black-gold',
+    id: 'agbada-2',
+    name: 'Regal Blue Agbada',
+    imageId: 'agbada-img-2',
     category: 'Traditional',
     sizes: ['Free Size'],
-    description: 'A bold black agbada with striking gold embroidery details.'
+    description: 'A deep blue agbada for a regal and commanding presence.'
   },
   {
-    id: '11',
-    name: 'Earthen Tone Agbada',
-    imageId: 'agbada-brown',
+    id: 'agbada-3',
+    name: 'Classic Cream Agbada',
+    imageId: 'agbada-img-3',
     category: 'Traditional',
     sizes: ['Free Size'],
-    description: 'A sophisticated brown agbada, perfect for a subtle and classy look.'
+    description: 'A timeless cream-colored agbada, perfect for any occasion.'
   },
   {
-    id: '12',
-    name: 'White Patterned Agbada',
-    imageId: 'agbada-white-pattern',
+    id: 'agbada-4',
+    name: 'Maroon Patterned Agbada',
+    imageId: 'agbada-img-4',
     category: 'Traditional',
     sizes: ['Free Size'],
-    description: 'An elegant white agbada featuring a unique, subtle pattern.'
+    description: 'Rich maroon agbada with intricate patterns.'
+  },
+  {
+    id: 'agbada-5',
+    name: 'Charcoal Grey Agbada',
+    imageId: 'agbada-img-5',
+    category: 'Traditional',
+    sizes: ['Free Size'],
+    description: 'A modern and sleek charcoal grey agbada.'
   },
   {
     id: 'cap-1',
-    name: 'Asake Style Red Cap',
-    imageId: 'native-cap-red-gold',
+    name: 'Intricate Gold & Black Cap',
+    imageId: 'cap-img-1',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'A vibrant red native cap with striking gold embroidery, embodying a bold and regal look.'
+    description: 'A beautifully crafted cap with intricate gold and black details.'
   },
   {
     id: 'cap-2',
-    name: 'Oga Black Aso-Oke Cap',
-    imageId: 'native-cap-black-intricate',
+    name: 'Royal Purple & Gold Cap',
+    imageId: 'cap-img-2',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'An intricately designed black Aso-Oke cap, perfect for making a sophisticated statement.'
+    description: 'Feel like royalty with this stunning purple and gold cap.'
   },
   {
     id: 'cap-3',
-    name: 'Classic White & Gold Swirl Cap',
-    imageId: 'native-cap-white-gold-swirl',
+    name: 'Silver-Lined Blue Cap',
+    imageId: 'cap-img-3',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'A timeless white cap featuring an elegant gold swirl design, suitable for any grand occasion.'
+    description: 'A stylish blue cap accented with fine silver lines.'
   },
   {
     id: 'cap-4',
-    name: 'Royal Blue & Silver Cap',
-    imageId: 'native-cap-blue-silver',
+    name: 'Woven Earth-Tone Cap',
+    imageId: 'cap-img-4',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'A majestic royal blue cap detailed with fine silver embroidery for a distinguished appearance.'
+    description: 'A cap with a unique woven texture in earthy tones.'
   },
   {
     id: 'cap-5',
-    name: 'Minimalist Black Fila',
-    imageId: 'native-cap-black-simple',
+    name: 'Golden Swirl Pattern Cap',
+    imageId: 'cap-img-5',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'A simple yet elegant black Fila, versatile for both casual and formal traditional wear.'
+    description: 'An eye-catching cap with a dynamic golden swirl pattern.'
   }
 ];
 
