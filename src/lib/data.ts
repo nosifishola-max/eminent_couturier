@@ -15,44 +15,12 @@ export type Product = {
   id: string;
   name: string;
   imageId: string;
-  category: 'Traditional' | 'Native Cap' | 'Kaftan';
+  category: 'Native Cap' | 'Kaftan';
   sizes: string[];
   description: string;
 };
 
 export const products: Product[] = [
-  {
-    id: 'agbada-2',
-    name: 'Regal Blue Agbada',
-    imageId: '',
-    category: 'Traditional',
-    sizes: ['Free Size'],
-    description: 'Command attention in this deep royal blue Agbada. Its rich hue and classic, flowing silhouette create an aura of royalty and power.'
-  },
-  {
-    id: 'agbada-3',
-    name: 'Classic Cream Agbada',
-    imageId: '',
-    category: 'Traditional',
-    sizes: ['Free Size'],
-    description: 'Timeless and versatile, this classic cream Agbada is a wardrobe essential. The clean lines and immaculate tailoring offer a look of pure, understated elegance.'
-  },
-  {
-    id: 'agbada-4',
-    name: 'Maroon Patterned Agbada',
-    imageId: '',
-    category: 'Traditional',
-    sizes: ['Free Size'],
-    description: 'Make a bold statement with this rich maroon Agbada, featuring intricate, contrasting patterns for a look that is both traditional and contemporary.'
-  },
-  {
-    id: 'agbada-5',
-    name: 'Charcoal Grey Agbada',
-    imageId: '',
-    category: 'Traditional',
-    sizes: ['Free Size'],
-    description: 'Modern sophistication defines this charcoal grey Agbada. The sleek, dark fabric combined with a flawless cut offers a sharp, contemporary take on a timeless classic.'
-  },
   {
     id: 'kaftan-1',
     name: 'Ivory White Embroidered Kaftan',
