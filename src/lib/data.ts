@@ -24,7 +24,7 @@ export const products: Product[] = [
   {
     id: 'agbada-2',
     name: 'Regal Blue Agbada',
-    imageId: 'agbada-img-2',
+    imageId: '',
     category: 'Traditional',
     sizes: ['Free Size'],
     description: 'Command attention in this deep royal blue Agbada. Its rich hue and classic, flowing silhouette create an aura of royalty and power.'
@@ -32,7 +32,7 @@ export const products: Product[] = [
   {
     id: 'agbada-3',
     name: 'Classic Cream Agbada',
-    imageId: 'agbada-img-3',
+    imageId: '',
     category: 'Traditional',
     sizes: ['Free Size'],
     description: 'Timeless and versatile, this classic cream Agbada is a wardrobe essential. The clean lines and immaculate tailoring offer a look of pure, understated elegance.'
@@ -40,7 +40,7 @@ export const products: Product[] = [
   {
     id: 'agbada-4',
     name: 'Maroon Patterned Agbada',
-    imageId: 'agbada-img-4',
+    imageId: '',
     category: 'Traditional',
     sizes: ['Free Size'],
     description: 'Make a bold statement with this rich maroon Agbada, featuring intricate, contrasting patterns for a look that is both traditional and contemporary.'
@@ -48,7 +48,7 @@ export const products: Product[] = [
   {
     id: 'agbada-5',
     name: 'Charcoal Grey Agbada',
-    imageId: 'agbada-img-5',
+    imageId: '',
     category: 'Traditional',
     sizes: ['Free Size'],
     description: 'Modern sophistication defines this charcoal grey Agbada. The sleek, dark fabric combined with a flawless cut offers a sharp, contemporary take on a timeless classic.'
