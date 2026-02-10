@@ -200,26 +200,7 @@ export type Fabric = {
   description: string;
 };
 
-export const fabrics: Fabric[] = [
-  {
-    id: '1',
-    name: 'Italian Silk',
-    imageId: 'fabric-silk',
-    description: 'Luxuriously smooth with a beautiful drape, our Italian silk is perfect for elegant gowns and blouses.',
-  },
-  {
-    id: '2',
-    name: 'Egyptian Cotton',
-    imageId: 'fabric-cotton',
-    description: 'Known for its softness and durability, this premium cotton is ideal for crisp shirts and comfortable kaftans.',
-  },
-  {
-    id: '3',
-    name: 'French Lace',
-    imageId: 'fabric-lace',
-    description: 'Intricate and delicate, our French lace adds a touch of romance and sophistication to any garment.',
-  },
-];
+export const fabrics: Fabric[] = [];
 
 
 export const getImageUrl = (id: string) => findImage(id);
