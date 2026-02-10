@@ -7,12 +7,6 @@
       "imageHint": "male fashion"
     },
     {
-      "id": "agbada-img-1",
-      "description": "Sky Blue Agbada",
-      "imageUrl": "https://image2url.com/r2/default/images/1770467108875-80bf2a23-0d04-4364-a7ba-a942aa134674.jpg",
-      "imageHint": "blue agbada"
-    },
-    {
       "id": "agbada-img-2",
       "description": "Regal Blue Agbada",
       "imageUrl": "https://image2url.com/r2/default/images/1770467127465-b3f985bd-ba75-4ccf-91f2-2e27ddd7ea5f.jpg",
@@ -35,6 +29,12 @@
       "description": "Charcoal Grey Agbada",
       "imageUrl": "https://image2url.com/r2/default/images/1770467173414-20c21197-ee44-4bd3-9a22-a06cd0a325e1.jpg",
       "imageHint": "grey agbada"
+    },
+    {
+      "id": "kaftan-img-1",
+      "description": "Elegant White Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708543838-88ae2a2e-77b9-438e-8e72-4b7037dfd4b1.jpeg",
+      "imageHint": "white kaftan"
     },
     {
       "id": "cap-img-1",

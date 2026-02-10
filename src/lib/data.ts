@@ -15,7 +15,7 @@ export type Product = {
   id: string;
   name: string;
   imageId: string;
-  category: 'Traditional' | 'Native Cap';
+  category: 'Traditional' | 'Native Cap' | 'Kaftan';
   sizes: string[];
   description: string;
 };
@@ -52,6 +52,14 @@ export const products: Product[] = [
     category: 'Traditional',
     sizes: ['Free Size'],
     description: 'Modern sophistication defines this charcoal grey Agbada. The sleek, dark fabric combined with a flawless cut offers a sharp, contemporary take on a timeless classic.'
+  },
+  {
+    id: 'kaftan-1',
+    name: 'Ivory White Embroidered Kaftan',
+    imageId: 'kaftan-img-1',
+    category: 'Kaftan',
+    sizes: ['S', 'M', 'L', 'XL'],
+    description: 'A pristine ivory white kaftan, elegantly detailed with contrasting black embroidery on the chest. This piece combines comfort with sophisticated design, perfect for any special occasion.'
   },
   {
     id: 'cap-1',
