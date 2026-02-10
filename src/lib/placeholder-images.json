@@ -3,7 +3,7 @@
     {
       "id": "hero-image",
       "description": "Elegant fashion shot for hero section",
-      "imageUrl": "https://images.unsplash.com/photo-1617137968427-4dd47d311500?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNDE5ODJ8MHwxfHNlYXJjaHwzfHxuaWdlcmlhbiUyMG1hbiUyMGZhc2hpb258ZW58MHx8fHwxNzE3MjE3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1594744806289-44f43b3a4f61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzNDE5ODJ8MHwxfHNlYXJjaHw3fHxuaWdlcmlhbiUyMG1hbiUyMGZhc2hpb258ZW58MHx8fHwxNzE3MjE3MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "male fashion"
     },
     {
@@ -35,6 +35,78 @@
       "description": "Elegant White Kaftan",
       "imageUrl": "https://image2url.com/r2/default/images/1770708543838-88ae2a2e-77b9-438e-8e72-4b7037dfd4b1.jpeg",
       "imageHint": "white kaftan"
+    },
+    {
+      "id": "kaftan-img-2",
+      "description": "Subtle Elegance Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708663554-71cf580c-b52d-4408-ab3f-6ea3e954e417.jpeg",
+      "imageHint": "white kaftan"
+    },
+    {
+      "id": "kaftan-img-3",
+      "description": "Midnight Gold Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708700206-c581a32a-6c02-41e7-b64d-77a4b7124fb8.jpeg",
+      "imageHint": "black kaftan"
+    },
+    {
+      "id": "kaftan-img-4",
+      "description": "Classic Cream Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708735214-6777bd15-db95-47e6-aa61-a0547e624fb8.jpeg",
+      "imageHint": "cream kaftan"
+    },
+    {
+      "id": "kaftan-img-5",
+      "description": "Onyx Embroidered Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708771757-a5fb7533-39b6-411e-91de-f1ef61a7eb6f.jpeg",
+      "imageHint": "black kaftan"
+    },
+    {
+      "id": "kaftan-img-6",
+      "description": "Azure Texture Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708812412-d477fb2c-5f5b-4201-b4bf-bd3589eefe69.jpeg",
+      "imageHint": "blue kaftan"
+    },
+    {
+      "id": "kaftan-img-7",
+      "description": "Graphite Two-Tone Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708877359-a2cc1ce6-ee07-452d-a615-c06e5fbf921f.jpeg",
+      "imageHint": "grey kaftan"
+    },
+    {
+      "id": "kaftan-img-8",
+      "description": "Sky Blue Sheen Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708962661-b0bda18f-3161-4ae8-b8fa-2fec972c7149.jpeg",
+      "imageHint": "blue kaftan"
+    },
+    {
+      "id": "kaftan-img-9",
+      "description": "Minimalist Black Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770708998156-b41057c8-94f9-4b5a-80a9-13c6351862f5.jpeg",
+      "imageHint": "black kaftan"
+    },
+    {
+      "id": "kaftan-img-10",
+      "description": "Pristine White Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770709031648-64da67bf-5f91-497e-8077-156ba26af413.jpeg",
+      "imageHint": "white kaftan"
+    },
+    {
+      "id": "kaftan-img-11",
+      "description": "Azure Stripe Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770709059189-a1ce1ffc-3961-4a97-b6f4-f6b2fe98d025.jpeg",
+      "imageHint": "striped kaftan"
+    },
+    {
+      "id": "kaftan-img-12",
+      "description": "Earthy Brown Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770709098533-79294a46-a156-4bf5-ae53-688df116c34f.jpeg",
+      "imageHint": "brown kaftan"
+    },
+    {
+      "id": "kaftan-img-13",
+      "description": "Sterling Grey Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770709203549-2bc8c83d-89c5-4173-a9c9-0568f61ebd4d.jpeg",
+      "imageHint": "grey kaftan"
     },
     {
       "id": "cap-img-1",
