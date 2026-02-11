@@ -27,7 +27,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-1',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A pristine ivory white kaftan, elegantly detailed with contrasting black embroidery on the chest. This piece combines comfort with sophisticated design, perfect for any special occasion.'
+    description: ''
   },
   {
     id: 'kaftan-2',
@@ -35,7 +35,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-2',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A brilliant white kaftan featuring subtle, tasteful grey embroidery around the collar. The perfect choice for a clean, sophisticated look.'
+    description: ''
   },
   {
     id: 'kaftan-3',
@@ -43,7 +43,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-3',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'This striking black kaftan boasts bold, golden embroidery on the chest, creating a powerful and luxurious statement.'
+    description: ''
   },
   {
     id: 'kaftan-4',
@@ -51,7 +51,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-4',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'Simple and refined, this cream-colored kaftan offers a timeless look. Its clean design makes it a versatile piece for any wardrobe.'
+    description: ''
   },
   {
     id: 'kaftan-5',
@@ -59,7 +59,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-5',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A sharp black kaftan detailed with intricate white embroidery on the chest, offering a modern and stylish contrast.'
+    description: ''
   },
   {
     id: 'kaftan-6',
@@ -67,7 +67,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-6',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'This unique kaftan comes in a deep azure blue with a distinctive textured fabric, perfect for making a subtle yet stylish impression.'
+    description: ''
   },
   {
     id: 'kaftan-7',
@@ -75,7 +75,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-7',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A contemporary two-tone kaftan featuring shades of graphite grey. The modern color blocking makes this a standout piece.'
+    description: ''
   },
   {
     id: 'kaftan-8',
@@ -83,7 +83,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-8',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A beautiful sky blue kaftan with a subtle sheen to the fabric. This piece is both elegant and eye-catching.'
+    description: ''
   },
   {
     id: 'kaftan-9',
@@ -91,7 +91,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-9',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'The essence of elegance. This all-black kaftan is perfectly tailored for a sharp, minimalist aesthetic.'
+    description: ''
   },
   {
     id: 'kaftan-10',
@@ -99,7 +99,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-10',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'Clean, crisp, and classic. This pristine white kaftan features a very subtle woven pattern for a touch of texture.'
+    description: ''
   },
   {
     id: 'kaftan-11',
@@ -107,7 +107,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-11',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A stylish kaftan with vertical stripes of azure blue and white, offering a fresh and modern look.'
+    description: ''
   },
   {
     id: 'kaftan-12',
@@ -115,7 +115,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-12',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A rich, earthy brown kaftan that provides a warm and grounded look. Simple, yet profoundly stylish.'
+    description: ''
   },
   {
     id: 'kaftan-13',
@@ -123,7 +123,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-13',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A handsome kaftan in a clean sterling grey. Its understated color makes it a versatile and sophisticated choice.'
+    description: ''
   },
   {
     id: 'kaftan-14',
@@ -131,7 +131,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-14',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A stunning white kaftan featuring elaborate gold embroidery that exudes opulence. A perfect statement piece for prestigious events.'
+    description: ''
   },
   {
     id: 'kaftan-15',
@@ -139,7 +139,7 @@ export const products: Product[] = [
     imageId: 'kaftan-img-15',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
-    description: 'A sleek black kaftan featuring a subtle, self-colored pattern on the chest for a touch of modern texture. The epitome of understated elegance.'
+    description: ''
   },
   {
     id: 'cap-1',
@@ -147,7 +147,7 @@ export const products: Product[] = [
     imageId: 'cap-img-1',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'Crown your attire with this exquisite black cap, featuring dense, intricate gold embroidery that signifies prestige and style.'
+    description: ''
   },
   {
     id: 'cap-2',
@@ -155,7 +155,7 @@ export const products: Product[] = [
     imageId: 'cap-img-2',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'Exude royalty with this majestic purple cap. Lavish gold embroidery swirls across the rich fabric, creating a look of opulence and high status.'
+    description: ''
   },
   {
     id: 'cap-3',
@@ -163,7 +163,7 @@ export const products: Product[] = [
     imageId: 'cap-img-3',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'This deep blue cap is beautifully accented with fine, geometric silver embroidery, offering a crisp and distinguished look.'
+    description: ''
   },
   {
     id: 'cap-4',
@@ -171,7 +171,7 @@ export const products: Product[] = [
     imageId: 'cap-img-4',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'Celebrate natural textures with this uniquely woven cap. The rich, earthy brown tones provide a look that is both grounded and exceptionally stylish.'
+    description: ''
   },
   {
     id: 'cap-5',
@@ -179,7 +179,7 @@ export const products: Product[] = [
     imageId: 'cap-img-5',
     category: 'Native Cap',
     sizes: ['One Size'],
-    description: 'Capture the eye with this dynamic black cap. A bold, golden swirl pattern dominates the design, creating a sense of movement and artistic flair.'
+    description: ''
   }
 ];
 
