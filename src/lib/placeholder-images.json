@@ -85,6 +85,18 @@
       "imageHint": "grey kaftan"
     },
     {
+      "id": "kaftan-img-14",
+      "description": "Regal White & Gold Embroidered Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770771636519-682e6e6a-5b20-427b-8f7c-1fc8ad3fa0ed.jpeg",
+      "imageHint": "white kaftan"
+    },
+    {
+      "id": "kaftan-img-15",
+      "description": "Modern Noir Textured Kaftan",
+      "imageUrl": "https://image2url.com/r2/default/images/1770771652196-ed4b88c7-7632-44c6-ab4f-12f1bc1801a9.jpeg",
+      "imageHint": "black kaftan"
+    },
+    {
       "id": "cap-img-1",
       "description": "Intricate Gold & Black Cap",
       "imageUrl": "https://image2url.com/r2/default/images/1770475223340-6a6127b0-c410-417e-ad2f-fac753bea5a9.jpg",

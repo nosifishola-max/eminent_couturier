@@ -126,6 +126,22 @@ export const products: Product[] = [
     description: 'A handsome kaftan in a clean sterling grey. Its understated color makes it a versatile and sophisticated choice.'
   },
   {
+    id: 'kaftan-14',
+    name: 'Regal White & Gold Embroidered Kaftan',
+    imageId: 'kaftan-img-14',
+    category: 'Kaftan',
+    sizes: ['S', 'M', 'L', 'XL'],
+    description: 'A stunning white kaftan featuring elaborate gold embroidery that exudes opulence. A perfect statement piece for prestigious events.'
+  },
+  {
+    id: 'kaftan-15',
+    name: 'Modern Noir Textured Kaftan',
+    imageId: 'kaftan-img-15',
+    category: 'Kaftan',
+    sizes: ['S', 'M', 'L', 'XL'],
+    description: 'A sleek black kaftan featuring a subtle, self-colored pattern on the chest for a touch of modern texture. The epitome of understated elegance.'
+  },
+  {
     id: 'cap-1',
     name: 'Intricate Gold & Black Cap',
     imageId: 'cap-img-1',
