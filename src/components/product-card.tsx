@@ -34,7 +34,6 @@ export function ProductCard({ product }: ProductCardProps) {
         </CardHeader>
       )}
       <CardContent className="p-4 flex-grow">
-        <h3 className="text-lg font-semibold font-headline">{product.name}</h3>
         <p className="text-muted-foreground text-sm">{product.category}</p>
       </CardContent>
       <CardFooter className="p-4 pt-0 flex justify-end items-center">
