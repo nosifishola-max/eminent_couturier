@@ -5,8 +5,6 @@ import { useForm } from "react-hook-form"
 import * as z from "zod"
 import { format } from "date-fns"
 import { Calendar as CalendarIcon } from "lucide-react"
-import { collection, addDoc } from "firebase/firestore";
-import { ref, uploadString, getDownloadURL } from "firebase/storage";
 
 import { cn } from "@/lib/utils"
 import { Button } from "@/components/ui/button"
@@ -28,8 +26,7 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { Calendar } from "@/components/ui/calendar"
 import { Checkbox } from "@/components/ui/checkbox"
-import { useFirebase } from "@/firebase"
-import { addDocumentNonBlocking } from "@/firebase"
+import { BRAND_NAME } from "@/lib/constants"
 
 
 const formSchema = z.object({
@@ -108,7 +105,6 @@ type FormValues = z.infer<typeof formSchema>
 
 export default function CustomOrderPage() {
   const { toast } = useToast()
-  const { firestore, storage } = useFirebase();
 
   const form = useForm<FormValues>({
     resolver: zodResolver(formSchema),
@@ -148,62 +144,75 @@ export default function CustomOrderPage() {
   const outfitType = form.watch("outfitType");
   const fabricType = form.watch("fabricType");
 
-  async function onSubmit(values: FormValues) {
-    if (!firestore) {
-        toast({
-            variant: "destructive",
-            title: "Uh oh! Something went wrong.",
-            description: "Could not connect to the database. Please try again later.",
-        });
-        return;
-    }
+  function onSubmit(values: FormValues) {
+    const measurementParts = [
+      `*Bespoke Tailoring Order - ${values.fullName}*`,
+      "",
+      "*SECTION 1: CUSTOMER INFORMATION*",
+      `- Full Name: ${values.fullName}`,
+      `- Phone: ${values.phone}`,
+      `- Email: ${values.email || 'N/A'}`,
+      `- Delivery Address: ${values.deliveryAddress}`,
+      `- Gender: ${values.gender}`,
+      "",
+      "*SECTION 2: OUTFIT DETAILS*",
+      `- Outfit Type: ${values.outfitType === 'other' ? values.otherOutfitType : values.outfitType}`,
+      `- Fit Preference: ${values.fitPreference}`,
+      `- Sleeve Style: ${values.sleeveStyle}`,
+      `- Trouser Style: ${values.trouserStyle || 'N/A'}`,
+      "",
+      "*SECTION 3: BODY MEASUREMENTS (in inches)*",
+      "*Upper Body*",
+      `- Neck: ${values.neck || 'N/A'}`,
+      `- Shoulder: ${values.shoulder || 'N/A'}`,
+      `- Chest: ${values.chest || 'N/A'}`,
+      gender === 'female' && `- Bust: ${values.bust || 'N/A'}`,
+      gender === 'female' && `- Under Bust: ${values.underBust || 'N/A'}`,
+      `- Armhole: ${values.armhole || 'N/A'}`,
+      `- Sleeve Length: ${values.sleeveLength || 'N/A'}`,
+      `- Bicep: ${values.bicep || 'N/A'}`,
+      `- Wrist: ${values.wrist || 'N/A'}`,
+      `- Top Length: ${values.topLength || 'N/A'}`,
+      "",
+      "*Lower Body*",
+      `- Waist: ${values.waist || 'N/A'}`,
+      `- Hip: ${values.hip || 'N/A'}`,
+      `- Thigh: ${values.thigh || 'N/A'}`,
+      `- Knee: ${values.knee || 'N/A'}`,
+      `- Ankle: ${values.ankle || 'N/A'}`,
+      `- Trouser Length: ${values.trouserLength || 'N/A'}`,
+      "",
+      "*SECTION 4: FABRIC & DESIGN*",
+      `- Fabric Provided By: ${values.fabricProvidedBy}`,
+      `- Fabric Type: ${values.fabricType === 'other' ? values.otherFabricType : values.fabricType}`,
+      `- Color Preference: ${values.colorPreference || 'N/A'}`,
+      `- Design Instructions: ${values.designInstructions || 'N/A'}`,
+      values.designReference?.[0] && `(Customer will send design reference image in chat)`,
+      "",
+      "*SECTION 5: DELIVERY & TIMELINE*",
+      `- Preferred Delivery Date: ${values.deliveryDate ? format(values.deliveryDate, "PPP") : "Not specified"}`,
+      `- Urgency: ${values.urgency}`,
+      "",
+      "*SECTION 6: ADDITIONAL NOTES*",
+      `- Special Body Features: ${values.specialBodyFeatures || 'N/A'}`,
+      `- Comfort Notes: ${values.comfortNotes || 'N/A'}`,
+      "",
+      "---",
+      `This order was submitted via the ${BRAND_NAME} website.`
+    ];
 
-    try {
-        let designReferenceUrl = "";
-        const file = values.designReference?.[0];
+    const message = measurementParts.filter(Boolean).join('\n');
+    const whatsAppNumber = "2348102134389";
+    const encodedMessage = encodeURIComponent(message);
+    const whatsappUrl = `https://wa.me/${whatsAppNumber}?text=${encodedMessage}`;
 
-        if (file && storage) {
-            const reader = new FileReader();
-            reader.readAsDataURL(file);
-            reader.onload = async () => {
-                const dataUrl = reader.result as string;
-                const storageRef = ref(storage, `design-references/${Date.now()}_${file.name}`);
-                const snapshot = await uploadString(storageRef, dataUrl, 'data_url');
-                designReferenceUrl = await getDownloadURL(snapshot.ref);
-                saveData(values, designReferenceUrl);
-            }
-        } else {
-            saveData(values, designReferenceUrl);
-        }
+    window.open(whatsappUrl, '_blank');
 
-    } catch (e: any) {
-        console.error("Error submitting form: ", e);
-        toast({
-            variant: "destructive",
-            title: "Uh oh! Something went wrong.",
-            description: "There was a problem submitting your request. Please try again.",
-        });
-    }
-  }
-
-  async function saveData(values: FormValues, designReferenceUrl: string) {
-      if (!firestore) return;
-      const { designReference, ...restOfValues } = values;
-      const docData = {
-          ...restOfValues,
-          deliveryDate: values.deliveryDate ? format(values.deliveryDate, "PPP") : "Not specified",
-          designReferenceUrl: designReferenceUrl,
-          orderDate: new Date(),
-          status: "New",
-      };
-
-      await addDocumentNonBlocking(collection(firestore, "customOrders"), docData);
-
-      toast({
-        title: "Measurements Submitted! 🎉",
-        description: "Thank you for your custom order request. We will review the details and get back to you shortly.",
-      })
-      form.reset()
+    toast({
+      title: "Redirecting to WhatsApp! 🚀",
+      description: "Your measurements have been prepared. Please send the message in WhatsApp.",
+    })
+    form.reset();
   }
 
   return (
@@ -441,7 +450,7 @@ export default function CustomOrderPage() {
                                 {...rest}
                             />
                         </FormControl>
-                        <FormDescription>Upload an image of your desired design.</FormDescription>
+                        <FormDescription>Upload an image of your desired design. You will be prompted to send this in the WhatsApp chat.</FormDescription>
                         <FormMessage />
                     </FormItem>
                 )} />
