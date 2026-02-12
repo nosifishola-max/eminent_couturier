@@ -8,7 +8,7 @@
     },
     {
       "id": "kaftan-img-1",
-      "description": "Elegant White Kaftan",
+      "description": "Ivory White Embroidered Kaftan",
       "imageUrl": "https://image2url.com/r2/default/images/1770708543838-88ae2a2e-77b9-438e-8e72-4b7037dfd4b1.jpeg",
       "imageHint": "white kaftan"
     },
@@ -141,8 +141,8 @@
     {
       "id": "about-us-image",
       "description": "Image for the about us page",
-      "imageUrl": "https://images.unsplash.com/photo-1596215729705-7489703554b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWxlJTIwdGFpbG9yfGVufDB8fHx8fDE3NzAzMjU0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "male tailor"
+      "imageUrl": "https://images.unsplash.com/photo-1625479141886-48f087e62d01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0YWlsb3IlMjB3b3JraW5nfGVufDB8fHx8MTc3MDkzNjk1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tailor working"
     }
   ]
 }
