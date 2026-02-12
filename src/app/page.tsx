@@ -32,18 +32,6 @@ export default function Home() {
           data-ai-hint={heroImageHint}
           sizes="100vw"
         />
-        <div className="absolute inset-0 bg-black/50" />
-        <div className="relative container h-full flex flex-col items-start justify-center text-white">
-          <h1 className="text-4xl md:text-6xl font-extrabold font-headline leading-tight max-w-2xl">
-            Elegance, Redefined.
-          </h1>
-          <p className="mt-4 text-lg md:text-xl max-w-xl text-white/90">
-            Experience the pinnacle of Nigerian craftsmanship with our bespoke and ready-to-wear fashion.
-          </p>
-          <Button asChild size="lg" className="mt-8 bg-primary text-primary-foreground hover:bg-primary/90">
-            <Link href="/shop">Shop Collection</Link>
-          </Button>
-        </div>
       </section>
 
       {/* Featured Products Section */}
