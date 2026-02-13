@@ -40,7 +40,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 text-primary mt-1" />
-                <span>ladzas plaza, Federal housing estate, Olomore, Abeokuta, ogun. Nigeria</span>
+                <span>40 Federal Housing Estate Road, Area, Abeokuta 110101, Ogun State</span>
               </li>
             </ul>
           </div>

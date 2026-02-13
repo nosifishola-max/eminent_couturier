@@ -60,12 +60,12 @@ export default function ContactPage() {
             <h2 className="text-3xl font-bold font-headline mb-4">Visit Our Studio</h2>
             <div className="flex items-center justify-center gap-2 text-muted-foreground">
                 <MapPin className="h-5 w-5 text-primary" />
-                <span>ladzas plaza, Federal housing estate, Olomore, Abeokuta, ogun. Nigeria</span>
+                <span>40 Federal Housing Estate Road, Area, Abeokuta 110101, Ogun State</span>
             </div>
             <div className="mt-6 rounded-lg overflow-hidden h-80 bg-muted">
                <iframe
                 className="w-full h-full"
-                src="https://www.google.com/maps?q=ladzas+plaza,+Federal+housing+estate,+Olomore,+Abeokuta,+ogun.+Nigeria&output=embed"
+                src="https://www.google.com/maps?q=40+Federal+Housing+Estate+Road,+Area,+Abeokuta+110101,+Ogun+State&output=embed"
                 style={{ border: 0 }}
                 allowFullScreen={true}
                 loading="lazy"
