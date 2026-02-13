@@ -15,7 +15,7 @@ export type Product = {
   id: string;
   name: string;
   imageId: string;
-  category: 'Native Cap' | 'Kaftan' | 'Ankara Bespoke' | 'Casual Wear';
+  category: 'Native Cap' | 'Kaftan' | 'Ankara Bespoke' | 'Casual Wear' | 'executive Agbada design';
   sizes: string[];
   description: string;
 };
@@ -25,7 +25,7 @@ export const products: Product[] = [
     id: 'kaftan-1',
     name: '',
     imageId: 'kaftan-img-1',
-    category: 'Kaftan',
+    category: 'executive Agbada design',
     sizes: ['S', 'M', 'L', 'XL'],
     description: ''
   },
