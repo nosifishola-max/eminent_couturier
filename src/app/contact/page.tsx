@@ -60,10 +60,17 @@ export default function ContactPage() {
             <h2 className="text-3xl font-bold font-headline mb-4">Visit Our Studio</h2>
             <div className="flex items-center justify-center gap-2 text-muted-foreground">
                 <MapPin className="h-5 w-5 text-primary" />
-                <span>Federal housing RD, Olomore, Abeokuta, ogun.</span>
+                <span>Federal housing RD, Olomore, Abeokuta, ogun. Nigeria</span>
             </div>
-            <div className="mt-6 rounded-lg overflow-hidden h-80 bg-muted flex items-center justify-center">
-               <p className="text-muted-foreground">[Map Placeholder]</p>
+            <div className="mt-6 rounded-lg overflow-hidden h-80 bg-muted">
+               <iframe
+                className="w-full h-full"
+                src="https://www.google.com/maps?q=Federal+housing+RD,+Olomore,+Abeokuta,+ogun.+Nigeria&output=embed"
+                style={{ border: 0 }}
+                allowFullScreen={true}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+               ></iframe>
             </div>
       </div>
 

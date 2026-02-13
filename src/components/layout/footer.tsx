@@ -40,7 +40,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2">
                 <MapPin className="h-4 w-4 text-primary mt-1" />
-                <span>Federal housing RD, Olomore, Abeokuta, ogun.</span>
+                <span>Federal housing RD, Olomore, Abeokuta, ogun. Nigeria</span>
               </li>
             </ul>
           </div>
