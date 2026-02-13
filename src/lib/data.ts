@@ -15,7 +15,7 @@ export type Product = {
   id: string;
   name: string;
   imageId: string;
-  category: 'Native Cap' | 'Kaftan' | 'Ankara Bespoke';
+  category: 'Native Cap' | 'Kaftan' | 'Ankara Bespoke' | 'Casual Wear';
   sizes: string[];
   description: string;
 };
@@ -49,7 +49,7 @@ export const products: Product[] = [
     id: 'kaftan-4',
     name: '',
     imageId: 'kaftan-img-4',
-    category: 'Kaftan',
+    category: 'Casual Wear',
     sizes: ['S', 'M', 'L', 'XL'],
     description: ''
   },
