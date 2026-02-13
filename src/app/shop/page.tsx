@@ -5,7 +5,7 @@ import { products, type Product } from '@/lib/data';
 import { ProductCard } from '@/components/product-card';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
-const categories = ['All', 'Kaftan', 'Native Cap', 'Ankara Bespoke', 'Casual Wear', 'executive Agbada design'];
+const categories = ['All', 'Kaftan', 'Native Cap', 'Ankara Bespoke', 'Casual Wear', 'Executive Agbada'];
 
 export default function ShopPage() {
   const [selectedCategory, setSelectedCategory] = useState('All');
