@@ -64,8 +64,7 @@ const formSchema = z.object({
 
   // Section 4
   fabricProvidedBy: z.enum(["customer", "tailor"], { required_error: "Please specify who provides the fabric." }),
-  fabricType: z.string({ required_error: "Please select a fabric type." }),
-  otherFabricType: z.string().optional(),
+  fabricType: z.enum(["regular", "premium", "executive"]).optional(),
   colorPreference: z.string().optional(),
   designReference: z.any().optional(),
   designInstructions: z.string().optional(),
@@ -92,13 +91,13 @@ const formSchema = z.object({
     path: ["otherOutfitType"],
 })
 .refine(data => {
-    if (data.fabricType === 'other') {
-        return !!data.otherFabricType && data.otherFabricType.length > 0;
+    if (data.fabricProvidedBy === 'tailor') {
+        return !!data.fabricType;
     }
     return true;
 }, {
-    message: "Please specify the fabric type",
-    path: ["otherFabricType"],
+    message: "Please select a fabric package when the tailor is providing the fabric.",
+    path: ["fabricType"],
 });
 
 type FormValues = z.infer<typeof formSchema>
@@ -130,7 +129,6 @@ export default function CustomOrderPage() {
       knee: "",
       ankle: "",
       trouserLength: "",
-      otherFabricType: "",
       colorPreference: "",
       designInstructions: "",
       specialBodyFeatures: "",
@@ -142,9 +140,15 @@ export default function CustomOrderPage() {
 
   const gender = form.watch("gender");
   const outfitType = form.watch("outfitType");
-  const fabricType = form.watch("fabricType");
+  const fabricProvidedBy = form.watch("fabricProvidedBy");
 
   function onSubmit(values: FormValues) {
+    const fabricPrices: Record<string, string> = {
+      regular: "NGN 35,000",
+      premium: "NGN 55,000",
+      executive: "NGN 68,000"
+    };
+
     const measurementParts = [
       `*Bespoke Tailoring Order - ${values.fullName}*`,
       "",
@@ -184,7 +188,7 @@ export default function CustomOrderPage() {
       "",
       "*SECTION 4: FABRIC & DESIGN*",
       `- Fabric Provided By: ${values.fabricProvidedBy}`,
-      `- Fabric Type: ${values.fabricType === 'other' ? values.otherFabricType : values.fabricType}`,
+      values.fabricProvidedBy === 'tailor' && values.fabricType && `- Fabric Package: ${values.fabricType.charAt(0).toUpperCase() + values.fabricType.slice(1)} - ${fabricPrices[values.fabricType]}`,
       `- Color Preference: ${values.colorPreference || 'N/A'}`,
       `- Design Instructions: ${values.designInstructions || 'N/A'}`,
       values.designReference?.[0] && `(Customer will send design reference image in chat)`,
@@ -399,37 +403,30 @@ export default function CustomOrderPage() {
                     <FormItem className="space-y-3">
                         <FormLabel>Fabric Provided By</FormLabel>
                         <FormControl><RadioGroup onValueChange={field.onChange} defaultValue={field.value} className="flex gap-8">
-                                <FormItem className="flex items-center space-x-3 space-y-0"><FormControl><RadioGroupItem value="customer" /></FormControl><FormLabel className="font-normal">Customer</FormLabel></FormItem>
-                                <FormItem className="flex items-center space-x-3 space-y-0"><FormControl><RadioGroupItem value="tailor" /></FormControl><FormLabel className="font-normal">Tailor</FormLabel></FormItem>
+                                <FormItem className="flex items-center space-x-3 space-y-0"><FormControl><RadioGroupItem value="customer" /></FormControl><FormLabel className="font-normal">I will provide my own fabric</FormLabel></FormItem>
+                                <FormItem className="flex items-center space-x-3 space-y-0"><FormControl><RadioGroupItem value="tailor" /></FormControl><FormLabel className="font-normal">Please provide fabric for me</FormLabel></FormItem>
                         </RadioGroup></FormControl><FormMessage />
                     </FormItem>
                 )} />
-                <FormField control={form.control} name="fabricType" render={({ field }) => (
-                    <FormItem>
-                        <FormLabel>Fabric Type / Texture</FormLabel>
-                        <Select onValueChange={field.onChange} defaultValue={field.value}>
-                            <FormControl><SelectTrigger><SelectValue placeholder="Select fabric..." /></SelectTrigger></FormControl>
-                            <SelectContent>
-                                <SelectItem value="cotton">Cotton</SelectItem>
-                                <SelectItem value="linen">Linen</SelectItem>
-                                <SelectItem value="wool">Wool</SelectItem>
-                                <SelectItem value="silk">Silk</SelectItem>
-                                <SelectItem value="senator">Senator Material</SelectItem>
-                                <SelectItem value="cashmere">Cashmere</SelectItem>
-                                <SelectItem value="other">Other (specify)</SelectItem>
-                            </SelectContent>
-                        </Select><FormMessage />
-                    </FormItem>
-                )} />
-                {fabricType === 'other' && (
-                    <FormField control={form.control} name="otherFabricType" render={({ field }) => (
-                        <FormItem>
-                            <FormLabel>Specify Fabric Type</FormLabel>
-                            <FormControl><Input placeholder="e.g., Brocade" {...field} /></FormControl>
-                            <FormMessage />
-                        </FormItem>
-                    )} />
+                
+                {fabricProvidedBy === 'tailor' && (
+                  <FormField control={form.control} name="fabricType" render={({ field }) => (
+                      <FormItem>
+                          <FormLabel>Fabric Package</FormLabel>
+                          <Select onValueChange={field.onChange} defaultValue={field.value}>
+                              <FormControl><SelectTrigger><SelectValue placeholder="Select a fabric package..." /></SelectTrigger></FormControl>
+                              <SelectContent>
+                                  <SelectItem value="regular">Regular - NGN 35,000</SelectItem>
+                                  <SelectItem value="premium">Premium - NGN 55,000</SelectItem>
+                                  <SelectItem value="executive">Executive - NGN 68,000</SelectItem>
+                              </SelectContent>
+                          </Select>
+                          <FormDescription>This price covers the fabric and tailoring service.</FormDescription>
+                          <FormMessage />
+                      </FormItem>
+                  )} />
                 )}
+
                 <FormField control={form.control} name="colorPreference" render={({ field }) => (
                     <FormItem><FormLabel>Color Preference</FormLabel><FormControl><Input placeholder="e.g., Navy Blue, Emerald Green" {...field} /></FormControl><FormMessage /></FormItem>
                 )} />
