@@ -15,7 +15,7 @@ export type Product = {
   id: string;
   name: string;
   imageId: string;
-  category: 'Native Cap' | 'Kaftan';
+  category: 'Native Cap' | 'Kaftan' | 'Ankara Bespoke';
   sizes: string[];
   description: string;
 };
@@ -23,7 +23,7 @@ export type Product = {
 export const products: Product[] = [
   {
     id: 'kaftan-1',
-    name: 'Ivory White Embroidered Kaftan',
+    name: '',
     imageId: 'kaftan-img-1',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -31,7 +31,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-2',
-    name: 'Subtle Elegance Kaftan',
+    name: '',
     imageId: 'kaftan-img-2',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -39,7 +39,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-3',
-    name: 'Midnight Gold Kaftan',
+    name: '',
     imageId: 'kaftan-img-3',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -47,7 +47,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-4',
-    name: 'Classic Cream Kaftan',
+    name: '',
     imageId: 'kaftan-img-4',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -55,23 +55,23 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-5',
-    name: 'Onyx Embroidered Kaftan',
+    name: '',
     imageId: 'kaftan-img-5',
-    category: 'Kaftan',
+    category: 'Ankara Bespoke',
     sizes: ['S', 'M', 'L', 'XL'],
     description: ''
   },
   {
     id: 'kaftan-6',
-    name: 'Azure Texture Kaftan',
+    name: '',
     imageId: 'kaftan-img-6',
-    category: 'Kaftan',
+    category: 'Ankara Bespoke',
     sizes: ['S', 'M', 'L', 'XL'],
     description: ''
   },
   {
     id: 'kaftan-7',
-    name: 'Graphite Two-Tone Kaftan',
+    name: '',
     imageId: 'kaftan-img-7',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -79,7 +79,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-8',
-    name: 'Sky Blue Sheen Kaftan',
+    name: '',
     imageId: 'kaftan-img-8',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -87,7 +87,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-9',
-    name: 'Minimalist Black Kaftan',
+    name: '',
     imageId: 'kaftan-img-9',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -95,7 +95,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-10',
-    name: 'Pristine White Kaftan',
+    name: '',
     imageId: 'kaftan-img-10',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -103,7 +103,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-11',
-    name: 'Azure Stripe Kaftan',
+    name: '',
     imageId: 'kaftan-img-11',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -111,7 +111,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-12',
-    name: 'Earthy Brown Kaftan',
+    name: '',
     imageId: 'kaftan-img-12',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -119,7 +119,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-13',
-    name: 'Sterling Grey Kaftan',
+    name: '',
     imageId: 'kaftan-img-13',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -127,7 +127,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-14',
-    name: 'Regal White & Gold Embroidered Kaftan',
+    name: '',
     imageId: 'kaftan-img-14',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -135,7 +135,7 @@ export const products: Product[] = [
   },
   {
     id: 'kaftan-15',
-    name: 'Modern Noir Textured Kaftan',
+    name: '',
     imageId: 'kaftan-img-15',
     category: 'Kaftan',
     sizes: ['S', 'M', 'L', 'XL'],
@@ -143,7 +143,7 @@ export const products: Product[] = [
   },
   {
     id: 'cap-1',
-    name: 'Intricate Gold & Black Cap',
+    name: '',
     imageId: 'cap-img-1',
     category: 'Native Cap',
     sizes: ['One Size'],
@@ -151,7 +151,7 @@ export const products: Product[] = [
   },
   {
     id: 'cap-2',
-    name: 'Royal Purple & Gold Cap',
+    name: '',
     imageId: 'cap-img-2',
     category: 'Native Cap',
     sizes: ['One Size'],
@@ -159,7 +159,7 @@ export const products: Product[] = [
   },
   {
     id: 'cap-3',
-    name: 'Silver-Lined Blue Cap',
+    name: '',
     imageId: 'cap-img-3',
     category: 'Native Cap',
     sizes: ['One Size'],
@@ -167,7 +167,7 @@ export const products: Product[] = [
   },
   {
     id: 'cap-4',
-    name: 'Woven Earth-Tone Cap',
+    name: '',
     imageId: 'cap-img-4',
     category: 'Native Cap',
     sizes: ['One Size'],
@@ -175,7 +175,7 @@ export const products: Product[] = [
   },
   {
     id: 'cap-5',
-    name: 'Golden Swirl Pattern Cap',
+    name: '',
     imageId: 'cap-img-5',
     category: 'Native Cap',
     sizes: ['One Size'],
