@@ -113,7 +113,7 @@ service cloud.firestore {
       }
 
       /**
-       * @description A user's private collection of their own reviews or testimonials.
+       * @description A user's private collection of their own reviews.
        * @path /users/{userId}/customerReviews/{reviewId}
        * @allow User 'user-abc' can (get) their own review from '/users/user-abc/customerReviews/rev-123'.
        * @deny User 'user-xyz' cannot (delete) a review from '/users/user-abc/customerReviews/rev-123'.

@@ -114,7 +114,7 @@
       "$schema": "http://json-schema.org/draft-07/schema#",
       "title": "CustomerReview",
       "type": "object",
-      "description": "Represents a customer review or testimonial.",
+      "description": "Represents a customer review.",
       "properties": {
         "id": {
           "type": "string",
@@ -315,7 +315,7 @@
           "schema": {
             "$ref": "#/backend/entities/CustomerReview"
           },
-          "description": "Stores customer reviews and testimonials. Includes denormalized 'customerId' for authorization independence.",
+          "description": "Stores customer reviews. Includes denormalized 'customerId' for authorization independence.",
           "params": [
             {
               "name": "userId",

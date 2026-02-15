@@ -15,7 +15,7 @@ const navLinks = [
   { href: "/custom-order", label: "Custom Order" },
   { href: "/fabrics", label: "Our Fabrics" },
   { href: "/about", label: "About Us" },
-  { href: "/reviews", label: "Testimonials" },
+  { href: "/reviews", label: "Client Reviews" },
   { href: "/contact", label: "Contact" },
 ];
 

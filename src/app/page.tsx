@@ -74,7 +74,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Testimonials Section */}
+      {/* Client Reviews Section */}
       <section className="py-16 md:py-24 bg-background">
         <div className="container">
           <div className="text-center mb-12">
