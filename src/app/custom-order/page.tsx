@@ -520,7 +520,7 @@ export default function CustomOrderPage() {
                         <FormControl><Checkbox checked={field.value} onCheckedChange={field.onChange} /></FormControl>
                         <div className="space-y-1 leading-none">
                             <FormLabel>I agree to the tailoring terms and conditions.</FormLabel>
-                            <FormDescription>You can review our terms and conditions <a href="#" className="text-primary hover:underline">here</a>.</FormDescription>
+                            <FormDescription>You can review our terms and conditions <a href="/terms" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">here</a>.</FormDescription>
                             <FormMessage />
                         </div>
                     </FormItem>
