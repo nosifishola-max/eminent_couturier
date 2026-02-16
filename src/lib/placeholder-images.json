@@ -3,7 +3,7 @@
     {
       "id": "hero-image",
       "description": "Elegant fashion shot for hero section",
-      "imageUrl": "https://image2url.com/r2/default/images/1770970332442-f9c61499-8789-47b8-a28a-2d4a7499198d.jpg",
+      "imageUrl": "https://image2url.com/r2/default/images/1771270576344-1e4708f3-b1b7-4a4d-982b-f9df0826c9de.jpeg",
       "imageHint": "man kaftan"
     },
     {
@@ -141,7 +141,7 @@
     {
       "id": "about-us-image",
       "description": "Image for the about us page",
-      "imageUrl": "https://images.unsplash.com/photo-1625479141886-48f087e62d01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0YWlsb3IlMjB3b3JraW5nfGVufDB8fHx8MTc3MDkzNjk1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1753162658216-13e9cb395982?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxUYWlsb3IlMjBhdCUyMHdvcmt8ZW58MHx8fHwxNzcxMjcwNzUwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "Tailor at work"
     }
   ]
